@@ -3,16 +3,16 @@
 Topical index for special functions formalization in Lean 4. **[How to use this index in your project](https://github.com/mrdouglasny/lean-index/blob/main/docs/use-topic-index.md)**
 
 <!-- STATS_START -->
-**67,482 topic-matched declarations** across **62 repositories** (scanned 86 repos, 328,186 declarations).
+**71,840 topic-matched declarations** across **70 repositories** (scanned 98 repos, 342,829 declarations).
 
 Tracks Lean declarations related to:
-- **Modular forms** (22,133 matches): modular/cusp forms, Eisenstein series, Jacobi theta, Dedekind eta, upper half plane
-- **Zeta and L-functions** (21,850 matches): Riemann/Hurwitz zeta, Dirichlet L-series, Euler products, Bernoulli numbers, arithmetic functions
-- **Power series** (8,861 matches): formal/multivariate power series, Hahn series, Fourier/Mellin transforms
-- **Classical special functions** (5,598 matches): Gamma, Beta, digamma, Pochhammer, hypergeometric, Gaussian, Stirling, Hermite, elliptic functions
-- **Exponential and logarithmic** (4,524 matches): exp, log, rpow, sqrt, complex powers
-- **Elliptic curves** (4,136 matches): Weierstrass curves, division polynomials, j-invariant
-- **Trigonometric** (2,761 matches): sin, cos, tan, arctan, hyperbolic functions, Chebyshev polynomials
+- **Zeta and L-functions** (22,867 matches): Riemann/Hurwitz zeta, Dirichlet L-series, Euler products, Bernoulli numbers, arithmetic functions
+- **Modular forms** (22,188 matches): modular/cusp forms, Eisenstein series, Jacobi theta, Dedekind eta, upper half plane
+- **Power series** (9,520 matches): formal/multivariate power series, Hahn series, Fourier/Mellin transforms
+- **Elliptic curves** (6,252 matches): Weierstrass curves, division polynomials, j-invariant
+- **Classical special functions** (6,117 matches): Gamma, Beta, digamma, Pochhammer, hypergeometric, Gaussian, Stirling, Hermite, elliptic functions
+- **Exponential and logarithmic** (4,729 matches): exp, log, rpow, sqrt, complex powers
+- **Trigonometric** (2,784 matches): sin, cos, tan, arctan, hyperbolic functions, Chebyshev polynomials
 <!-- STATS_END -->
 
 See [SELECTION.md](SELECTION.md) for exact selection criteria. See [REPOS.md](REPOS.md) for all indexed repositories.
@@ -23,42 +23,47 @@ See [SELECTION.md](SELECTION.md) for exact selection criteria. See [REPOS.md](RE
 | Repository | Topic Matches | Description |
 |-----------|:---:|-------------|
 | [AxiomMath/TernaryPoly](https://github.com/AxiomMath/TernaryPoly) | 16,615 | Lean formalization of ternary polynomial relations and periods of cusp forms |
-| [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4) | 13,568 | The math library for Lean 4 (indexed via cache, not cloned) |
+| [leanprover-community/mathlib4](https://github.com/leanprover-community/mathlib4) | 13,637 | The math library for Lean 4 (indexed via cache, not cloned) |
 | [teal-sea/zeta-lab](https://github.com/teal-sea/zeta-lab) | 9,019 | Computational number theory and Lean 4 formalization around the Riemann zeta... |
-| [josusanmartin/riemann](https://github.com/josusanmartin/riemann) | 7,616 | Riemann.fail — a reproducible formal-proof arena for bounds on zeros of the... |
+| [josusanmartin/riemann](https://github.com/josusanmartin/riemann) | 7,742 | Riemann.fail — a reproducible formal-proof arena for bounds on zeros of the... |
 | [dozenalist/WeightTwoCusps](https://github.com/dozenalist/WeightTwoCusps) | 6,302 | Lean 4 formalization of weight-two cusp forms, dimension formulas, and 99... |
 | [tomdif/RamanujanLean](https://github.com/tomdif/RamanujanLean) | 4,785 | Lean 4 + Mathlib proofs in Ramanujan mathematics: modular forms, partitions,... |
+| [AxiomMath/RamanujanPetersson](https://github.com/AxiomMath/RamanujanPetersson) | 2,243 | A Lean 4 proof of the Ramanujan–Petersson conjecture for holomorphic cusp forms... |
 | [abhisaha-git/fourier-jacobi-core-evaluation](https://github.com/abhisaha-git/fourier-jacobi-core-evaluation) | 1,434 | This Lean publication formalizes a substantial chunk of the local calculations... |
+| [mrklwk/zeta-density-three-over-two-sigma-lean](https://github.com/mrklwk/zeta-density-three-over-two-sigma-lean) | 1,279 | Lean 4 formalization of a zero-density estimate for the Riemann zeta function... |
 | [AxiomMath/ZetaZerosV2](https://github.com/AxiomMath/ZetaZerosV2) | 1,174 | Lean formalizations for the paper "A new proof that more than 2/3 of the zeros... |
 | [AlexKontorovich/PrimeNumberTheoremAnd](https://github.com/AlexKontorovich/PrimeNumberTheoremAnd) | 1,127 | Prime Number Theorem, L-series, Mellin transforms |
-| [khwilson/verified-lcalc](https://github.com/khwilson/verified-lcalc) | 832 | Lean verification of elliptic curve arithmetic and L-functions |
-| [MichaelStollBayreuth/EllipticCurves](https://github.com/MichaelStollBayreuth/EllipticCurves) | 791 | Formalization in Lean of basic results from the theory of elliptic curves |
+| [khwilson/verified-lcalc](https://github.com/khwilson/verified-lcalc) | 1,080 | Lean verification of elliptic curve arithmetic and L-functions |
+| [MichaelStollBayreuth/EllipticCurves](https://github.com/MichaelStollBayreuth/EllipticCurves) | 754 | Formalization in Lean of basic results from the theory of elliptic curves |
 | [dozenalist/ModularFormsMod](https://github.com/dozenalist/ModularFormsMod) | 574 | Modular forms over subrings - reductions - partition congruences |
 | [AxiomMath/SupersingularCongruences](https://github.com/AxiomMath/SupersingularCongruences) | 408 | Lean formalization of Ken Ono's Modular forms for chromatic homotopy:... |
 | [CBirkbeck/ModularForms_Lean4](https://github.com/CBirkbeck/ModularForms_Lean4) | 258 | Modular forms in Lean 4 |
+| [shengtongz/chowla](https://github.com/shengtongz/chowla) | 250 | Lean 4 / Mathlib formalization of a counterexample to Chowla's cosine conjecture |
 | [slitsey/elliptic-periods-irrationality](https://github.com/slitsey/elliptic-periods-irrationality) | 228 | mu <= 3 for every real period of an elliptic curve over Q (paper; Lean to... |
 | [TintifaxTheGreat/zeta-rigidity](https://github.com/TintifaxTheGreat/zeta-rigidity) | 204 | A rigidity theorem: a valuation whose Dirichlet series matches the Riemann zeta... |
 | [arun-chandru/riemann_zeros](https://github.com/arun-chandru/riemann_zeros) | 195 | A formal lower bound for distinct critical-line zeros of the Riemann zeta... |
 | [arun-chandru/riemann-zeros](https://github.com/arun-chandru/riemann-zeros) | 195 | Clipped Gram energies and zero counts of the Riemann zeta function |
+| [mt0-svg/adversarial-bco](https://github.com/mt0-svg/adversarial-bco) | 178 | Optimal regret Õ(d^{3/2}√n) for adversarial bandit convex optimisation in... |
 | [ULSO-Webmaster/EisensteinSeries](https://github.com/ULSO-Webmaster/EisensteinSeries) | 176 |  |
 | [jrskiln/EisensteinSeries](https://github.com/jrskiln/EisensteinSeries) | 176 |  |
 | [attila-ac/hyperlocal](https://github.com/attila-ac/hyperlocal) | 167 | Off-Critical Riemann Zeta Zeros Cannot Seed Symmetric Entire Functions: A... |
 | [rmorleysmith/morley-smith-formal](https://github.com/rmorleysmith/morley-smith-formal) | 144 | Lean-verified results by Richard Morley-Smith: congruences between modular... |
 | [rafaelgrenier/KM_ANT_leanai](https://github.com/rafaelgrenier/KM_ANT_leanai) | 139 | This is an ai-generated Lean proof of a problem in mod 3 modular forms. The... |
 | [mt0-svg/calegari-slopes](https://github.com/mt0-svg/calegari-slopes) | 126 | Calegari's conjecture proved: the slopes of U_3 on 3-adic overconvergent cusp... |
-| [mt0-svg/adversarial-bco](https://github.com/mt0-svg/adversarial-bco) | 107 | Optimal regret Õ(d^{3/2}√n) for adversarial bandit convex optimisation in... |
 | [rohitkrjha/logarithm-measure](https://github.com/rohitkrjha/logarithm-measure) | 91 | Optimal irrationality measures for logarithms of rational numbers and a... |
 | [DiarHaidary/Rerandomized-Subsampled-Trigonometric-Transforms](https://github.com/DiarHaidary/Rerandomized-Subsampled-Trigonometric-Transforms) | 82 | Lean formalization of two-round Walsh SRHT embedding bounds, addressing Problem... |
 | [r52367950-max/rational-log-irrationality](https://github.com/r52367950-max/rational-log-irrationality) | 81 | Lean formalization of approximation bounds and irrationality exponents for... |
 | [laughinggas/padic-L-functions4](https://github.com/laughinggas/padic-L-functions4) | 78 | p-adic L-functions |
 | [lana-agents/heights](https://github.com/lana-agents/heights) | 69 | Formalization of height comparisons for elliptic curves |
-| [abhaymettu/bsd-lean](https://github.com/abhaymettu/bsd-lean) | 68 | Lean 4 proofs about the L-function of an elliptic curve, checked against... |
 | [BryceT233/power-series-ring-is-noetherian-](https://github.com/BryceT233/power-series-ring-is-noetherian-) | 60 | This file formalized that if $R$ is noetherian, then its power series ring... |
 | [girving/interval](https://github.com/girving/interval) | 55 | Interval arithmetic, rigorous numerics |
 | [halfblood12312300-cell/logarithmic-morris-lean](https://github.com/halfblood12312300-cell/logarithmic-morris-lean) | 54 | Lean 4 formalization and an unconditional proof of the logarithmic Morris... |
+| [shengtongz/chowla-cosine-counterexample](https://github.com/shengtongz/chowla-cosine-counterexample) | 50 | Lean 4 / Mathlib formalization of a counterexample to Chowla's cosine conjecture |
+| [carlok/baker-linear-forms-lean](https://github.com/carlok/baker-linear-forms-lean) | 47 | Baker's theorem on linear forms in logarithms (Baker 1966; the route of... |
 | [mo271/stirling](https://github.com/mo271/stirling) | 45 | Stirling's formula in Lean |
 | [eluckydog/flt-from-scratch](https://github.com/eluckydog/flt-from-scratch) | 40 | A study project tracing Fermat’s Last Theorem from first principles — Frey... |
 | [chenlingccll/a-lean4-formalisation-of-Hilbert-basis-theorem-for-power-series-ring](https://github.com/chenlingccll/a-lean4-formalisation-of-Hilbert-basis-theorem-for-power-series-ring) | 39 | a lean4 formalization of Hilbert basis theorem for power series ring. Supposed... |
+| [jcobosmeta/lean-matveev-theorem](https://github.com/jcobosmeta/lean-matveev-theorem) | 39 | Formalization of Matveev's lower bound for linear forms in logarithms in Lean 4... |
 | [lana-agents/orbicurve-cores](https://github.com/lana-agents/orbicurve-cores) | 36 | Once-punctured elliptic curves failing to admit a core. |
 | [josephmgerrety/SHOR-formal-lean-kernal-invalidation](https://github.com/josephmgerrety/SHOR-formal-lean-kernal-invalidation) | 35 | Lean formalizations of finite arithmetic counterexamples, unit-existence... |
 | [mjtb49/Bounds-on-linear-forms-in-logarithms](https://github.com/mjtb49/Bounds-on-linear-forms-in-logarithms) | 35 |  |
@@ -67,11 +72,13 @@ See [SELECTION.md](SELECTION.md) for exact selection criteria. See [REPOS.md](RE
 | [patunz/lseries-convergence](https://github.com/patunz/lseries-convergence) | 30 | Lean 4 proof, downstream of Tau Ceti, that the L-series of an elliptic curve... |
 | [ppadfoot/weierstrass-real-bases](https://github.com/ppadfoot/weierstrass-real-bases) | 29 | Weierstrass dimension conjecture (Mandelbrot). Lean 4 proof of the Hausdorff... |
 | [kaarelkaarelson/fast-ecdlp](https://github.com/kaarelkaarelson/fast-ecdlp) | 25 | A Fast Algorithm for Elliptic-Curve Discrete Logarithms: Lean 4 formalization... |
+| [BenFrohman/EllipticCurveRankZeroFormalization](https://github.com/BenFrohman/EllipticCurveRankZeroFormalization) | 22 | Lean 4 formalization of rank 0 and Sha[2]=0 for the elliptic curve y^2 = x^3 +... |
+| [2193145913/pi-sine-side-results](https://github.com/2193145913/pi-sine-side-results) | 18 | Four Lean-verified side results from the pi-sine project, with reproduction... |
 | [MichaelStollBayreuth/EulerProducts](https://github.com/MichaelStollBayreuth/EulerProducts) | 16 | Euler products for Dirichlet L-series |
 | [tomdif/EllipticCurveSafety](https://github.com/tomdif/EllipticCurveSafety) | 15 | Lean 4 kernel-checkable ECDLP curve-safety verifier (non-singular /... |
 | [AlexKontorovich/Lean-RH](https://github.com/AlexKontorovich/Lean-RH) | 15 | Riemann hypothesis formalization |
-| [x357ai/Completed-Riemann-Zeta-Function-in-Lean-4](https://github.com/x357ai/Completed-Riemann-Zeta-Function-in-Lean-4) | 14 | Machine-checked Lean 4 proof of the zero-free bound |ξ(s)| ≥ 2/5 on [3/5, 4/5]... |
-| [YinkaiYu/riemann-hypothesis-zero-free-region-lean4](https://github.com/YinkaiYu/riemann-hypothesis-zero-free-region-lean4) | 12 | Machine-checked Lean 4 proof of the zero-free region of the Riemann zeta... |
+| [SergiuBisceanu/logarithmic-bound](https://github.com/SergiuBisceanu/logarithmic-bound) | 13 | A logarithmic bound for unions of permutation strips — a paper by Sergiu... |
+| [yooeonwoo/green-open-problem-82-lean](https://github.com/yooeonwoo/green-open-problem-82-lean) | 12 | Standalone Lean 4 (v4.35.0-rc2) proof of Ben Green's Open Problem 82 lower... |
 | [loefflerd/ModularFormDimensions](https://github.com/loefflerd/ModularFormDimensions) | 11 | Finite-dimensionality of modular forms spaces |
 | [kckennylau/EllipticCurve](https://github.com/kckennylau/EllipticCurve) | 5 | Towards a general definition of elliptic curve over schemes |
 | [daniele-bolla/leanproject](https://github.com/daniele-bolla/leanproject) | 3 | Topological Sine Curve: Connected but Not Path-Connected (Lean 4 Formalization) |
@@ -79,8 +86,9 @@ See [SELECTION.md](SELECTION.md) for exact selection criteria. See [REPOS.md](RE
 | [hbghlyj/countable-sums-of-sines](https://github.com/hbghlyj/countable-sums-of-sines) | 2 |  |
 | [telaviv/p-adic-log-products](https://github.com/telaviv/p-adic-log-products) | 2 | Proof that log_p 2 · log_p(3+√2) is not an algebraic linear form in p-adic... |
 | [DavidVFeldman/Iterated-logarithms-trees](https://github.com/DavidVFeldman/Iterated-logarithms-trees) | 2 | v1.0 |
-| [isogeny-labs/lfd-summation-systems](https://github.com/isogeny-labs/lfd-summation-systems) | 1 | Code and data for the paper 'Last fall degrees of elliptic curve summation... |
+| [Asaka-Astronage/erdos-logarithmic-representations](https://github.com/Asaka-Astronage/erdos-logarithmic-representations) | 2 | Working proof of a sublogarithmic representation bound for an asymptotic basis... |
 | [Chen-chy/semidirect-qltc-improved-bounds](https://github.com/Chen-chy/semidirect-qltc-improved-bounds) | 1 | Proposed improved qLTCs via semidirect products: one-logarithm gains over DLV... |
+| [princeanand099/logarithmicrigidity](https://github.com/princeanand099/logarithmicrigidity) | 1 | Formalization not complete so far. |
 | [chenle02/neumann-cosine-lean](https://github.com/chenle02/neumann-cosine-lean) | 1 | Neumann cosine series on [0,L] and the discrete Neumann Laplacian in Lean 4 and... |
 | [laughinggas/bernoulli](https://github.com/laughinggas/bernoulli) | 1 | Bernoulli numbers |
 | [jamesa9283/special-functions](https://github.com/jamesa9283/special-functions) | 1 | Special functions in Lean |
