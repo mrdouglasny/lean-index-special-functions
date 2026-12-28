@@ -1,6 +1,6 @@
-# Changelog (since 2026-12-14)
+# Changelog (since 2026-12-21)
 
-## New Declarations (476202)
+## New Declarations (578249)
 
 ### Bounds-on-linear-forms-in-logarithms (+687)
 
@@ -495,6 +495,60 @@
 - `PaperIIClean.Module11.deep_odd_children_bound` (theorem) in PaperIIClean.TwinClusterParity
 - ... and 657 more
 
+### Hilberts-Tenth-center-manuscripts-mazur-isogeny-odd-integrality (+760)
+
+- `CuspDisk.Generic.Fibre.exclude_parameter` (theorem) in Examples
+- `CuspDisk.Generic.Fibre.via_actual_kernel` (theorem) in Examples
+- `MazurApplication.rational_odd` (theorem) in Examples
+- `MazurApplication.five_integral` (theorem) in Examples
+- `MazurApplication.level_not_dvd_den` (theorem) in Examples
+- `MazurApplication.j_den_power_of_two` (theorem) in Examples
+- `Conjectures.CenterManuscripts.MazurIsogenyOddIntegrality` (theorem) in MazurOdd
+- `CuspDisk.Generic.Fibre.descend_graph` (theorem) in MazurOdd.DescendGraph
+- `StablePlace.SymmetricAt` (def) in MazurOdd.OrderedPlace
+- `StablePlace.Symmetric` (def) in MazurOdd.OrderedPlace
+- `StablePlace.symmetry_cast` (theorem) in MazurOdd.OrderedPlace
+- `StablePlace.rat_compat` (theorem) in MazurOdd.OrderedPlace
+- `StablePlace.swap_rational` (theorem) in MazurOdd.OrderedPlace
+- `StablePlace.choose_order` (theorem) in MazurOdd.OrderedPlace
+- `StablePlace.of_stable_kernel_at_pole` (theorem) in MazurOdd.OrderedPlace
+- `PoleVal.nat_le` (lemma) in MazurOdd.PoleVal
+- `PoleVal.isolate` (theorem) in MazurOdd.PoleVal
+- `PoleVal.euler_ne` (theorem) in MazurOdd.PoleVal
+- `CuspDisk.Generic.Fibre.graphDiff` (def) in MazurOdd.GraphPair
+- `CuspDisk.Generic.Fibre.graph_inv` (theorem) in MazurOdd.GraphPair
+- `CuspDisk.Generic.Fibre.overComp` (def) in MazurOdd.GraphPair
+- `CuspDisk.Generic.Fibre.graph_map` (theorem) in MazurOdd.GraphPair
+- `CuspDisk.Generic.Fibre.graph_diag` (theorem) in MazurOdd.GraphPair
+- `CuspDisk.Generic.Fibre.local_rigid` (theorem) in MazurOdd.GraphPair
+- `CuspDisk.Points.coord_mod` (theorem) in MazurOdd.PointLin
+- `CuspDisk.Points.add_coord` (theorem) in MazurOdd.PointLin
+- `CuspDisk.Points.nsmul_coord` (theorem) in MazurOdd.PointLin
+- `CuspDisk.Generic.Fibre.affine_chart` (theorem) in MazurOdd.AffineGen
+- `CuspDisk.Generic.Fibre.map_chart` (theorem) in MazurOdd.AffineGen
+- `CuspDisk.Generic.Fibre.aj` (def) in MazurOdd.PointSpec
+- `CuspDisk.Generic.Fibre.Full` (def) in MazurOdd.PointSpec
+- `CuspDisk.Generic.Fibre.regular_w` (theorem) in MazurOdd.PointSpec
+- `CuspDisk.Generic.Fibre.point_spec` (theorem) in MazurOdd.PointSpec
+- `CuspDisk.Generic.Fibre.ev_sp` (theorem) in MazurOdd.PointSpec
+- `CuspDisk.Generic.Fibre.uniform_extension` (theorem) in MazurOdd.MazurIsogenyOddIntegrality
+- `CuspDisk.Generic.Fibre.integral_extension` (theorem) in MazurOdd.MazurIsogenyOddIntegrality
+- `CuspDisk.Generic.Fibre.bad_reduction_extension` (theorem) in MazurOdd.MazurIsogenyOddIntegrality
+- `mazur_isogeny_odd_integrality` (theorem) in MazurOdd.MazurIsogenyOddIntegrality
+- `PoleDerivative.shape` (def) in MazurOdd.PoleDerivative
+- `PoleDerivative.specialize` (theorem) in MazurOdd.PoleDerivative
+- `PoleDerivative.evaluate` (theorem) in MazurOdd.PoleDerivative
+- `PoleDerivative.euler_monomial` (lemma) in MazurOdd.PoleDerivative
+- `PoleDerivative.euler` (theorem) in MazurOdd.PoleDerivative
+- `PoleDerivative.integer_bound` (lemma) in MazurOdd.PoleDerivative
+- `PoleDerivative.derivative_ne` (theorem) in MazurOdd.PoleDerivative
+- `CuspDisk.Infinity.ls` (abbrev) in MazurOdd.CenterOrder
+- `CuspDisk.Infinity.ord_nonneg` (theorem) in MazurOdd.CenterOrder
+- `CuspDisk.Infinity.ord_pos` (theorem) in MazurOdd.CenterOrder
+- `CuspDisk.Infinity.ord_one` (theorem) in MazurOdd.CenterOrder
+- `CuspDisk.Infinity.ord_from_quotient` (theorem) in MazurOdd.CenterOrder
+- ... and 710 more
+
 ### Iterated-logarithms-trees (+88)
 
 - `FeldmanHu.IteratedLog.Full.a` (def) in Full
@@ -548,60 +602,6 @@
 - `FeldmanHu.IteratedLog.Full.a_row_one` (theorem) in Full
 - `FeldmanHu.IteratedLog.Full.S_one_ge_log` (theorem) in Full
 - ... and 38 more
-
-### KM_ANT_leanai (+1140)
-
-- `ActualHecke.eq_of_exact_sturm` (theorem) in ActualHecke.ExactSturm
-- `ActualHecke.eq_of_exact_sturm_weight12` (theorem) in ActualHecke.ExactSturm
-- `ActualHecke.integral_series_eq_of_complex` (theorem) in ActualHecke.ExactSturm
-- `ActualHecke.mod3_eq_of_integral_complex_lifts` (theorem) in ActualHecke.ExactSturm
-- `ActualHecke.E4Z` (def) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.HZ` (def) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.orbitAZ` (def) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.orbitBZ` (def) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.orbitCZ` (def) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.one_sub_X_pow_coeff` (theorem) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.factor_coeff` (theorem) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.T2_first_symmetric_coeff` (theorem) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.T2_second_symmetric_coeff` (theorem) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.T2_third_symmetric_coeff` (theorem) in ActualHecke.T2FiniteCoefficients
-- `ActualHecke.T2_symmetric_identities` (theorem) in ActualHecke.T2Actual
-- `ActualHecke.T2_initial` (theorem) in ActualHecke.T2Actual
-- `ActualHecke.T2_power_recurrence` (theorem) in ActualHecke.T2Actual
-- `ActualHecke.T2_evalDelta` (theorem) in ActualHecke.T2Actual
-- `ActualHecke.T2_iterate_zero_iff` (theorem) in ActualHecke.T2Actual
-- `ActualHecke.T2_squareRootBound_kills` (theorem) in ActualHecke.T2Actual
-- `ActualHecke.T2_polynomial_square_root` (theorem) in ActualHecke.T2Actual
-- `ActualHecke.qExpansion_E4_integral` (theorem) in ActualHecke.EisensteinIntegral
-- `ActualHecke.qExpansion_E4_cube_integral` (theorem) in ActualHecke.EisensteinIntegral
-- `ActualHecke.F3` (abbrev) in ActualHecke.Definitions
-- `ActualHecke.deltaTruncZ` (def) in ActualHecke.Definitions
-- `ActualHecke.deltaZ` (def) in ActualHecke.Definitions
-- `ActualHecke.delta` (def) in ActualHecke.Definitions
-- `ActualHecke.U` (def) in ActualHecke.Definitions
-- `ActualHecke.V` (def) in ActualHecke.Definitions
-- `ActualHecke.T2` (def) in ActualHecke.Definitions
-- `ActualHecke.S7` (def) in ActualHecke.Definitions
-- `ActualHecke.evalDelta` (def) in ActualHecke.Definitions
-- `ActualHecke.P2` (def) in ActualHecke.Definitions
-- `ActualHecke.P7` (def) in ActualHecke.Definitions
-- `ActualHecke.F7bar` (def) in ActualHecke.Definitions
-- `ActualHecke.orbitTrace` (def) in ActualHecke.Definitions
-- `ActualHecke.TwoBranches.zMap` (abbrev) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.a_integral` (lemma) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.b_integral` (lemma) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.c_integral` (lemma) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.first_integral` (lemma) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.second_integral` (lemma) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.third_integral` (lemma) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.coefficient_from_period_two` (lemma) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.dForm` (def) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.hForm` (def) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.firstForm` (def) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.secondForm` (def) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.thirdForm` (def) in ActualHecke.T2ModularIdentity
-- `ActualHecke.TwoBranches.firstCandidate` (def) in ActualHecke.T2ModularIdentity
-- ... and 1090 more
 
 ### Lean-RH (+210)
 
@@ -806,59 +806,59 @@
 - `RootCollapse.roots_tend_to_zero_of_acute_branch` (theorem) in RootCollapse
 - `RootCollapse.accumulation_point_on_level_set` (theorem) in RootCollapse
 
-### PrimeNumberTheoremAnd (+8696)
+### PrimeNumberTheoremAnd (+190)
 
-- `MeasureTheory.setIntegral_integral_swap` (theorem) in PrimeNumberTheoremAnd.MellinCalculus
-- `MeasureTheory.integral_comp_mul_right_I0i_haar` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MeasureTheory.integral_comp_mul_right_I0i_haar_real` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MeasureTheory.integral_comp_mul_left_I0i_haar` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MeasureTheory.integral_comp_rpow_I0i_haar_real` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MeasureTheory.integral_comp_inv_I0i_haar` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MeasureTheory.integral_comp_div_I0i_haar` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Complex.ofReal_rpow` (theorem) in PrimeNumberTheoremAnd.MellinCalculus
-- `Function.support_abs` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Function.support_ofReal` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Function.support_mul_subset_of_subset` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Function.support_of_along_fiber_subset_subset` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Function.support_deriv_subset_Icc` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `IntervalIntegral.integral_eq_integral_of_support_subset_Icc` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `SetIntegral.integral_eq_integral_inter_of_support_subset` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `SetIntegral.integral_eq_integral_inter_of_support_subset_Icc` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `intervalIntegral.norm_integral_le_of_norm_le_const'` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Filter.TendstoAtZero_of_support_in_Icc` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Filter.TendstoAtTop_of_support_in_Icc` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Filter.BigO_zero_atZero_of_support_in_Icc` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Filter.BigO_zero_atTop_of_support_in_Icc` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `deriv.ofReal_comp'` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `deriv.comp_ofReal'` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `PartialIntegration` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `PartialIntegration_of_support_in_Icc` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MellinConvolution` (def) in PrimeNumberTheoremAnd.MellinCalculus
-- `MellinConvolutionSymmetric` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `support_MellinConvolution_subsets` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `support_MellinConvolution` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MellinConvolutionTransform` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `mem_within_strip` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MellinOfPsi_aux` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MellinOfPsi` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `DeltaSpike` (def) in PrimeNumberTheoremAnd.MellinCalculus
-- `DeltaSpikeMass` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `DeltaSpikeSupport_aux` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `DeltaSpikeSupport'` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `DeltaSpikeSupport` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `DeltaSpikeContinuous` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `DeltaSpikeOfRealContinuous` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MellinOfDeltaSpike` (theorem) in PrimeNumberTheoremAnd.MellinCalculus
-- `MellinOfDeltaSpikeAt1` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MellinOfDeltaSpikeAt1_asymp` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `MellinOf1` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Smooth1` (def) in PrimeNumberTheoremAnd.MellinCalculus
-- `Smooth1_def_ite` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Smooth1Properties_estimate` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Smooth1Properties_below_aux` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Smooth1Properties_below` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- `Smooth1Properties_above_aux` (lemma) in PrimeNumberTheoremAnd.MellinCalculus
-- ... and 8646 more
+- `RectangleBorder` (def) in PrimeNumberTheoremAnd.Rectangle
+- `MeromorphicOnRectangle` (class) in PrimeNumberTheoremAnd.GeneralMeromorphic
+- `ZetaInvBound1` (lemma) in PrimeNumberTheoremAnd.ZetaBounds
+- `ZetaInvBound2` (lemma) in PrimeNumberTheoremAnd.ZetaBounds
+- `ZetaLowerBound3` (lemma) in PrimeNumberTheoremAnd.ZetaBounds
+- `StrongPNT` (theorem) in PrimeNumberTheoremAnd.StrongPNT
+- `HIntegral` (def) in PrimeNumberTheoremAnd.ResidueCalcOnRectangles
+- `VIntegral` (def) in PrimeNumberTheoremAnd.ResidueCalcOnRectangles
+- `RectangleIntegral` (def) in PrimeNumberTheoremAnd.ResidueCalcOnRectangles
+- `ArithmeticFunction.tau` (abbrev) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.LSeries_tau_eq_riemannZeta_sq` (theorem) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.LSeriesSummable_zeta_pow` (theorem) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.LSeries_zeta_pow_eq_riemannZeta_pow` (theorem) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.sigmaC_one_apply` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.sigmaC_one_apply_prime_pow` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.sigmaC_eq_sum_div` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.sigmaC_zero_apply` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.sigmaC_zero_apply_prime_pow` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.sigmaC_eq_prod_primeFactors_sum_range_factorization_pow_mul` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.zeta_mul_zeta_mul_zeta_mul_zeta_eq` (theorem) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.zeta_mul_tau_square_eq` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.LSeriesSummable_two_pow_omega` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.sumOnPrimePows` (def) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.sumOnPrimePows_apply` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.Complex.one_add_prime_cpow_ne_zero` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.two_pow_omega_LSeries_eulerProduct_tprod` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.zeta_pow_three_eq_alt` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.LSeriesSummable_moebius_sq` (theorem) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.powOfMultiplicative_isMultiplicative` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.moebius_sq_tsum_prime_pow` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `ArithmeticFunction.moebius_sq_LSeries_eulerProduct_tprod` (lemma) in PrimeNumberTheoremAnd.IwaniecKowalskiCh1
+- `formulaLtOne` (theorem) in PrimeNumberTheoremAnd.PerronFormula
+- `formulaGtOne` (theorem) in PrimeNumberTheoremAnd.PerronFormula
+- `integral_Ioi_exp_neg_mul_sin` (theorem) in PrimeNumberTheoremAnd.LaplaceInversion
+- `integrableOn_exp_neg_mul_sinc` (theorem) in PrimeNumberTheoremAnd.LaplaceInversion
+- `integral_Ioi_exp_neg_mul_const` (theorem) in PrimeNumberTheoremAnd.LaplaceInversion
+- `integral_Ioi_exp_neg_mul_const_mul_sin` (theorem) in PrimeNumberTheoremAnd.LaplaceInversion
+- `integrable_exp_neg_mul_sin_prod_Ioi` (theorem) in PrimeNumberTheoremAnd.LaplaceInversion
+- `integral_Ioi_exp_neg_mul_sinc_eq_arctan_inv` (theorem) in PrimeNumberTheoremAnd.LaplaceInversion
+- `tendsto_integral_Ioi_exp_neg_mul_sinc_nhdsGT_zero` (theorem) in PrimeNumberTheoremAnd.LaplaceInversion
+- `finsum_range_eq_sum_range` (lemma) in PrimeNumberTheoremAnd.Consequences
+- `primorial_bounds` (theorem) in PrimeNumberTheoremAnd.Consequences
+- `integral_log_inv_pos` (lemma) in PrimeNumberTheoremAnd.Consequences
+- `pi_asymp''` (theorem) in PrimeNumberTheoremAnd.Consequences
+- `pi_asymp` (theorem) in PrimeNumberTheoremAnd.Consequences
+- `pi_alt` (theorem) in PrimeNumberTheoremAnd.Consequences
+- `pn_asymptotic` (theorem) in PrimeNumberTheoremAnd.Consequences
+- `pn_pn_plus_one` (theorem) in PrimeNumberTheoremAnd.Consequences
+- `prime_between` (theorem) in PrimeNumberTheoremAnd.Consequences
+- `lambda_pnt` (theorem) in PrimeNumberTheoremAnd.Consequences
+- ... and 140 more
 
 ### PubLean-sine-beta-bkt (+18490)
 
@@ -1076,7 +1076,7 @@
 - `SineBetaMom.measurePreserving_principalCayleyAngles` (theorem) in SineBetaMom.CayleyJacobiLaw
 - ... and 7249 more
 
-### RamanujanLean (+42997)
+### RamanujanLean (+44106)
 
 - `lanes` (def) in scripts.rank607_dump
 - `Ramanujan.MultiQuintuple.fourPrimeJ` (def) in RamanujanTau.MultiQuintupleFourPrimePlaneLattices
@@ -1128,7 +1128,7 @@
 - `Ramanujan.MultiQuintuple.FourProjectiveLift.dot_base` (theorem) in RamanujanTau.MultiQuintupleFourShortCoherence
 - `Ramanujan.MultiQuintuple.FourProjectiveLift.pairing_eq` (theorem) in RamanujanTau.MultiQuintupleFourShortCoherence
 - `Ramanujan.MultiQuintuple.FourProjectiveLift.dot_identity` (theorem) in RamanujanTau.MultiQuintupleFourShortCoherence
-- ... and 42947 more
+- ... and 44056 more
 
 ### RamanujanPetersson (+10733)
 
@@ -1391,6 +1391,60 @@
 - `TernaryPoly.PolynomialFormHilbert.mem_maximalCodifferential_graph_iff` (theorem) in TernaryPeriodPolynomials.DifferentialForm.WeakTests
 - ... and 78379 more
 
+### Waldschmidt-conjecture-1-and-algebraic-independence-of-abelian-logarithms (+52747)
+
+- `Q484.MixedSlots.zeroTorsionTransferN7` (theorem) in snapshot.Q484.MixedSlots.ThreeShiftExconcrete
+- `Q484.MixedSlots.threeShiftZeroRetainedRowsN7` (def) in snapshot.Q484.MixedSlots.ThreeShiftExconcrete
+- `Q484.MixedSlots.mkExcludedConcreteN7` (def) in snapshot.Q484.MixedSlots.ThreeShiftExconcrete
+- `Q484.MixedSlots.filterCardLeN7` (def) in snapshot.Q484.MixedSlots.ThreeShiftZeroTorsionN7.branch2
+- `Q484.MixedSlots.threeShiftZeroTorsionN7` (theorem) in snapshot.Q484.MixedSlots.ThreeShiftExconcrete
+- `Q484.CompareFull.moving_joint_budget` (theorem) in snapshot.Q484.MoveBudget
+- `Q484.Main.eq4_basis_from_flat_cost` (theorem) in snapshot.Q484.Eq4Basis
+- `Q484.HeightFull.n7OrderedEq` (abbrev) in snapshot.Q484.N7IntegralVector
+- `Q484.HeightFull.n7IntegralVector` (theorem) in snapshot.Q484.N7IntegralVector
+- `Q484.QuantTheta.uniformNormDegreeBudget` (theorem) in snapshot.Q484.MixedNormNew
+- `Q484.Local.moving_corrected_operator` (theorem) in snapshot.Q484.MoveOperator
+- `Q484.HeightFull.rank64IntegralBernardi` (theorem) in snapshot.Q484.Rank64IntegralBernardi
+- `Q484.Height.fineBernardiIntegralRegulator` (theorem) in snapshot.Q484.FineBernardiIntegralRegulator
+- `Q484.Height.ComplexFactor.samplingNode` (theorem) in snapshot.Q484.SamplingNode
+- `Q484.Main.eq4_actual_logarithms` (theorem) in snapshot.Q484.Eq4Actual
+- `Q484.MovingCompare.moving_index_floor` (theorem) in snapshot.Q484.MoveSpace
+- `Q484.MovingCompare.moving_card_zero` (theorem) in snapshot.Q484.MoveSpace
+- `Q484.Height.fineTensorIntegralRegulator` (theorem) in snapshot.Q484.FineTensorIntegralRegulator
+- `Q484.ReceivingFull.mixed_logarithm_degree_budget` (theorem) in snapshot.Q484.MixedThresholdNew
+- `Q484.Main.period_real_coordinates` (theorem) in snapshot.Q484.Eq4Period
+- `Q484.Main.period_dual_readout` (theorem) in snapshot.Q484.Eq4Period
+- `Q484.ReceivingFull.mixedCostOfComplexPlane` (theorem) in snapshot.Q484.MixedCostNew
+- `Q484.NodeVary.eq4_stopped_orbit` (theorem) in snapshot.Q484.Eq4Stop
+- `Q484.HeightFull.rank65BernardiVector` (theorem) in snapshot.Q484.Rank65BernardiVector
+- `Q484.Height.markedActionJoint_scale` (theorem) in snapshot.Q484.MarkedActionJoint
+- `Q484.Height.markedActionJoint` (theorem) in snapshot.Q484.MarkedActionJoint
+- `Q484.Height.rank65DeRhamVector` (theorem) in snapshot.Q484.PencilCoordinates
+- `Q484.Rank.jointFinalFromSpectrum` (theorem) in snapshot.Q484.MixedJointNew
+- `Q484.OnePlaceFull.moveGridSize` (theorem) in snapshot.Q484.MoveGrid
+- `Q484.OnePlaceFull.moveGridError` (theorem) in snapshot.Q484.MoveGrid
+- `Q484.CompareFull.moving_uniform_precision` (theorem) in snapshot.Q484.MovePrecision
+- `Q484.Height.fineIntegralGram` (theorem) in snapshot.Q484.FineIntegralGram
+- `Q484.Height.ComplexFactor.samplingCorrection` (def) in snapshot.Q484.SamplingIncrement
+- `Q484.Height.ComplexFactor.samplingCorrection_apply` (theorem) in snapshot.Q484.SamplingIncrement
+- `Q484.Height.ComplexFactor.samplingIncrement` (theorem) in snapshot.Q484.SamplingIncrement
+- `Q484.OneEquation.orbit_of_coordinate_bounds` (theorem) in snapshot.Q484.Eq4Orbit
+- `Q484.OneEquation.nonzero_of_sample_readout` (theorem) in snapshot.Q484.Eq4Orbit
+- `Q484.PositiveSection.cutoff_uniform_bounds` (theorem) in snapshot.Q484.Charts25.CutoffBounds
+- `Q484.Charts25.chartapprox_tubes` (theorem) in snapshot.Q484.Charts25.Tubes
+- `Q484.Charts25.chart_common_denominator` (theorem) in snapshot.Q484.Charts25.Denom
+- `Q484.AddBounds.normalized_stability` (theorem) in snapshot.Q484.AddBounds.Stability
+- `Q484.AddBounds.norm_lt_one_of_origin_outside` (theorem) in snapshot.Q484.AddBounds.Stability
+- `Q484.AddBounds.origin_mem_maximal` (theorem) in snapshot.Q484.AddBounds.Stability
+- `Q484.AddBounds.graphVectorBounds` (theorem) in snapshot.Q484.AddBounds.Vector
+- `Q484.AddBounds.familyVectorEval` (theorem) in snapshot.Q484.AddBounds.Vector
+- `Q484.AddBounds.translation_cross` (theorem) in snapshot.Q484.AddBounds.Standard
+- `Q484.AddBounds.eval_aeval` (theorem) in snapshot.Q484.AddBounds.Cross
+- `Q484.AddBounds.cross_expansion` (theorem) in snapshot.Q484.AddBounds.Cross
+- `Q484.AddBounds.weighted_bound` (theorem) in snapshot.Q484.AddBounds.Cross
+- `Q484.AddBounds.three_charts` (theorem) in snapshot.Q484.AddBounds.ThreeCharts
+- ... and 52697 more
+
 ### WeightTwoCusps (+10804)
 
 - `WeightTwoCusps.zero_at_cusps_Gamma0_prime` (theorem) in WeightTwoCusps.CuspVanishing
@@ -1541,6 +1595,109 @@
 - `PowerSeries.exists_trunc_eq_mem_span_biUnion_of_forall_coeff_mem_span` (theorem) in hilbert_basis
 - `PowerSeries.isNoetherianRing'` (theorem) in hilbert_basis
 
+### al-battani-rational-spherical-cosines (+46)
+
+- `RefereeIndependentCheck.frozen_target_binding` (theorem) in lean.RefereeIndependentCheck
+- `Sphere.OddMod` (def) in lean.Spherical
+- `Sphere.DivTwo` (def) in lean.Spherical
+- `Sphere.OddMod.mul` (lemma) in lean.Spherical
+- `Sphere.DivTwo.of_shift` (lemma) in lean.Spherical
+- `Sphere.DivTwo.square_of_fourth` (lemma) in lean.Spherical
+- `Sphere.DivTwo.of_cycle` (lemma) in lean.Spherical
+- `Sphere.factor` (lemma) in lean.Spherical
+- `Sphere.back` (lemma) in lean.Spherical
+- `Sphere.preperiodic` (theorem) in lean.Spherical
+- `Sphere.obstruction` (lemma) in lean.Spherical
+- `Sphere.product_forces_square` (theorem) in lean.Spherical
+- `Sphere.triple_impossible` (theorem) in lean.Spherical
+- `Sphere.A` (abbrev) in lean.Traces
+- `Sphere.proper` (theorem) in lean.Traces
+- `Sphere.Angle` (def) in lean.Traces
+- `Sphere.C` (def) in lean.Traces
+- `Sphere.S` (def) in lean.Traces
+- `Sphere.Angle.nmul` (theorem) in lean.Traces
+- `Sphere.Angle.twice` (theorem) in lean.Traces
+- `Sphere.Angle.complement` (theorem) in lean.Traces
+- `Sphere.reduced_cos` (theorem) in lean.Traces
+- `Sphere.repeat_cos` (theorem) in lean.Traces
+- `Sphere.double_angle` (theorem) in lean.Traces
+- `Sphere.circle` (theorem) in lean.Traces
+- `Sphere.div_square` (theorem) in lean.Traces
+- `Sphere.div_fourth` (theorem) in lean.Traces
+- `Sphere.product_one` (theorem) in lean.Traces
+- `Sphere.product_pair` (theorem) in lean.Traces
+- `Sphere.no_general` (theorem) in lean.Traces
+- `Sphere.Quarter` (def) in lean.Classification
+- `Sphere.LongDistance` (def) in lean.Classification
+- `Sphere.Families` (def) in lean.Classification
+- `Sphere.cos_three_quarters` (theorem) in lean.Classification
+- `Sphere.cos_two_thirds` (theorem) in lean.Classification
+- `Sphere.sqroot` (theorem) in lean.Classification
+- `Sphere.lat_sin` (theorem) in lean.Classification
+- `Sphere.long_cos` (theorem) in lean.Classification
+- `Sphere.quarter_of_sq` (theorem) in lean.Classification
+- `Sphere.long_of_sq` (theorem) in lean.Classification
+- `Sphere.cos_quarter` (theorem) in lean.Classification
+- `Sphere.distance_eq` (theorem) in lean.Classification
+- `Sphere.one_zero` (theorem) in lean.Classification
+- `Sphere.two_nonzero` (theorem) in lean.Classification
+- `Sphere.genuine_impossible` (theorem) in lean.Classification
+- `Sphere.classify` (theorem) in lean.Classification
+
+### bell-singlet-projection (+516)
+
+- `main` (def) in Replay
+- `Mean.Orbit.rot` (def) in FreeBell.OrbitGeo
+- `Mean.Orbit.rot_cont` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.rot_meas` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.z0` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.z1` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.ext2` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.rot_first` (lemma) in FreeBell.OrbitGeo
+- `Mean.Orbit.rot_second` (lemma) in FreeBell.OrbitGeo
+- `Mean.Orbit.rot_add` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.rot_pi` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.rot_shift` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.rot_axis` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.unit_axis` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.dot_rot` (theorem) in FreeBell.OrbitGeo
+- `Mean.Orbit.rot_avg` (lemma) in FreeBell.OrbitGeo
+- `Mean.Orbit.bounded_ii` (lemma) in FreeBell.OrbitGeo
+- `Mean.Orbit.shift_ii` (lemma) in FreeBell.OrbitGeo
+- `Mean.Orbit.sweep` (lemma) in FreeBell.OrbitGeo
+- `Mean.Orbit.sweep_avg` (lemma) in FreeBell.OrbitGeo
+- `Mean.Dual.sym` (def) in FreeBell.Dual
+- `Mean.Dual.sym_meas` (theorem) in FreeBell.Dual
+- `Mean.Dual.sym_bound` (theorem) in FreeBell.Dual
+- `Mean.Dual.sym_test` (theorem) in FreeBell.Dual
+- `Mean.Dual.finite_extension` (theorem) in FreeBell.Dual
+- `Mean.dual_extension` (theorem) in FreeBell.Dual
+- `Mean.dual_projection` (theorem) in FreeBell.Dual
+- `Mean.row_space` (lemma) in FreeBell.SphereBelt
+- `Mean.belt_test` (lemma) in FreeBell.SphereBelt
+- `Mean.belt_space_core` (theorem) in FreeBell.SphereBelt
+- `Mean.Orbit.rot_unit` (lemma) in FreeBell.OrbitScore
+- `Mean.Orbit.sweep_unit` (lemma) in FreeBell.OrbitScore
+- `Mean.Orbit.res_bd` (lemma) in FreeBell.OrbitScore
+- `Mean.Orbit.res_m` (lemma) in FreeBell.OrbitScore
+- `Mean.Orbit.tri_m` (lemma) in FreeBell.OrbitScore
+- `Mean.Orbit.delta` (def) in FreeBell.OrbitScore
+- `Mean.Orbit.aux` (def) in FreeBell.OrbitScore
+- `Mean.Orbit.score` (def) in FreeBell.OrbitScore
+- `Mean.Orbit.score_eq` (lemma) in FreeBell.OrbitScore
+- `Mean.Orbit.delta_sweep` (lemma) in FreeBell.OrbitScore
+- `Mean.Orbit.aux_int` (lemma) in FreeBell.OrbitScore
+- `Mean.Orbit.score_avg` (lemma) in FreeBell.OrbitScore
+- `Mean.Orbit.fold4` (def) in FreeBell.OrbitQuarter
+- `Mean.Orbit.quadrant` (theorem) in FreeBell.OrbitQuarter
+- `Mean.Latitude.profile` (def) in FreeBell.CapBoundGlobal
+- `Mean.Latitude.profile_bound` (lemma) in FreeBell.CapBoundGlobal
+- `Mean.Latitude.primitive` (def) in FreeBell.CapBoundGlobal
+- `Mean.Latitude.d_primitive` (lemma) in FreeBell.CapBoundGlobal
+- `Mean.Latitude.global_half` (lemma) in FreeBell.CapBoundGlobal
+- `Mean.cap_global` (theorem) in FreeBell.CapBoundGlobal
+- ... and 466 more
+
 ### bernoulli (+8)
 
 - `exp_ne_constant` (theorem) in src.sheet3
@@ -1659,6 +1816,60 @@
 - `Bls381.beToNat_natToBe_of_lt` (theorem) in Bls381.Bytes
 - `Bls381.Curve.rhs` (def) in Curve.Curve.Point
 - ... and 790 more
+
+### bourgain-konyagin-sine-lean4 (+292)
+
+- `main` (def) in Replay
+- `Sine.g_three` (lemma) in Sine.Potential
+- `Sine.charge` (def) in Sine.Potential
+- `Sine.charge_nonneg` (lemma) in Sine.Potential
+- `Sine.total_charge` (lemma) in Sine.Potential
+- `Sine.prior` (lemma) in Sine.Potential
+- `Sine.tail_charge` (lemma) in Sine.Potential
+- `Sine.Dyadic.level_exists` (theorem) in Sine.KernelCap
+- `Sine.Dyadic.levels` (theorem) in Sine.KernelCap
+- `Sine.Dyadic.scaled_ratio` (theorem) in Sine.KernelCap
+- `Sine.Dyadic.tail_le` (theorem) in Sine.KernelCap
+- `Sine.Dyadic.cap_eq` (theorem) in Sine.KernelCap
+- `Sine.Dyadic.cost` (theorem) in Sine.KernelCap
+- `Sine.dyadic_cost_le_log` (theorem) in Sine.KernelCap
+- `Sine.cap_cost` (theorem) in Sine.KernelCap
+- `Sine.disp` (def) in Sine.EdgeTest
+- `Sine.weightCap` (def) in Sine.EdgeTest
+- `Sine.shift_point` (theorem) in Sine.EdgeTest
+- `Sine.shift_bound` (theorem) in Sine.EdgeTest
+- `Sine.edge_arithmetic` (lemma) in Sine.BalanceMaster
+- `Sine.edge_test` (theorem) in Sine.EdgeTest
+- `Sine.LinearForms.z` (def) in Sine.LinearForms
+- `Sine.LinearForms.z_exp` (theorem) in Sine.LinearForms
+- `Sine.LinearForms.norm_z` (theorem) in Sine.LinearForms
+- `Sine.LinearForms.z_cost` (theorem) in Sine.LinearForms
+- `Sine.LinearForms.positiveValue` (def) in Sine.LinearForms
+- `Sine.LinearForms.block_cost` (theorem) in Sine.LinearForms
+- `Sine.LinearForms.amp` (def) in Sine.LinearForms
+- `Sine.LinearForms.approx_positiveZ` (theorem) in Sine.LinearForms
+- `Sine.LinearForms.approx_positive` (theorem) in Sine.LinearForms
+- `Sine.LinearForms.approx_signed` (theorem) in Sine.LinearForms
+- `Sine.LinearForms.approx_complex` (theorem) in Sine.LinearForms
+- `Sine.approx_g` (theorem) in Sine.LinearForms
+- `Sine.approx_h` (theorem) in Sine.LinearForms
+- `Sine.Parameters.depth_le` (lemma) in Sine.ParametersTail
+- `Sine.Parameters.tail_arithmetic` (lemma) in Sine.ParametersTail
+- `Sine.Parameters.truncation_tail` (lemma) in Sine.ParametersTail
+- `Sine.Parameters.exponential_tail` (lemma) in Sine.ParametersTail
+- `Sine.scale` (def) in Sine.Scales
+- `Sine.scales` (def) in Sine.Scales
+- `Sine.penalty` (def) in Sine.Scales
+- `Sine.scale_bounds` (lemma) in Sine.Scales
+- `Sine.penalty_nonneg` (lemma) in Sine.Scales
+- `Sine.Noise.exp_mid` (lemma) in Sine.NoiseEnergy
+- `Sine.Noise.two_sums` (lemma) in Sine.NoiseEnergy
+- `Sine.Noise.running` (def) in Sine.NoiseEnergy
+- `Sine.Noise.propagate` (lemma) in Sine.NoiseEnergy
+- `Sine.Noise.mass_sum` (lemma) in Sine.NoiseEnergy
+- `Sine.Noise.edge_exp` (lemma) in Sine.NoiseEnergy
+- `Sine.Noise.energy` (theorem) in Sine.NoiseEnergy
+- ... and 242 more
 
 ### calegari-slopes (+753)
 
@@ -2162,6 +2373,60 @@
 - `KeyVanish.top_term_le` (lemma) in RequestProject.Key
 - `KeyVanish.key_vanish` (theorem) in RequestProject.Key
 
+### critical-series-parallel-resistance-lean (+957)
+
+- `Critical.Sharp.Threshold` (structure) in CriticalResistance.Sharp
+- `Critical.Sharp.ThresholdCond` (structure) in CriticalResistance.Sharp
+- `Critical.Sharp.B₀` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.Threshold.jump` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.ThresholdCond.strict` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.Threshold.anti` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.Threshold.unique` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.ψRes` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.res_gap` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.ψRes_pos` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.exp_neg_ψRes` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.ψRes_jump` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.B₀_res` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.ψRes_lower` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.threshold_res` (theorem) in CriticalResistance.Sharp
+- `Critical.Sharp.fRes_thresholdCond` (theorem) in CriticalResistance.Sharp
+- `Critical.Sharp.lawCDF` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.translateLaw` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.halfSum` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.oddThreshold` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.K` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.cutSum` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.stepCDF` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.translateLaw_prob` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.lawCDF_translate` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.stepCDF_translate` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.measurable_branches` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.cut_integrable` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.stepLaw` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.halfSum_prob` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.stepLaw_prob` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.lawCDF_stepLaw` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.above_right` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.Sf_cut` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.Pf_cut` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.cut_integral` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.kernel_integrable` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.cut_difference` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.kernel` (theorem) in CriticalResistance.Sharp
+- `Critical.Sharp.update` (theorem) in CriticalResistance.Sharp
+- `Critical.Sharp.m` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.windowD` (def) in CriticalResistance.Sharp
+- `Critical.Sharp.m_zero` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.m_upper` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.m_two` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.m_scaled` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.m_slope` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.m_lower` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.m_initial` (lemma) in CriticalResistance.Sharp
+- `Critical.Sharp.m_crossing` (lemma) in CriticalResistance.Sharp
+- ... and 907 more
+
 ### ec-dlog-lhalf2-lean (+945)
 
 - `LHalf2CompactV4.Main.theorem_P_alpha_barriers` (theorem) in LHalf2CompactV4.Main
@@ -2269,6 +2534,60 @@
 - `ENatValRing.decr_val_p_mul` (lemma) in ECTate.Algebra.ValuedRing
 - `ENatValRing.sub_val_zero_n` (lemma) in ECTate.Algebra.ValuedRing
 - ... and 266 more
+
+### eight-harmonic-crest-factor-lean (+5782)
+
+- `CFM.Eight.unitWave` (def) in Research.Claim.Main
+- `CFM.Eight.wave` (def) in Research.Claim.Main
+- `CFM.Eight.waveOf` (def) in Research.Claim.Main
+- `CFM.Eight.rel` (def) in Research.Claim.Main
+- `CFM.Eight.rel_zero` (theorem) in Research.Claim.Main
+- `CFM.Eight.wave_eq` (theorem) in Research.Claim.Main
+- `CFM.Eight.sqrt_pos` (theorem) in Research.Claim.Main
+- `CFM.Eight.unitWave_gauge` (theorem) in Research.Claim.Main
+- `CFM.Eight.chartCos` (def) in Research.Claim.Main
+- `CFM.Eight.chartSin` (def) in Research.Claim.Main
+- `CFM.Eight.chart_circle` (theorem) in Research.Claim.Main
+- `CFM.Eight.chart_inverse` (theorem) in Research.Claim.Main
+- `CFM.Eight.harmonic` (def) in Research.Claim.Main
+- `CFM.Eight.harmonic_trig` (theorem) in Research.Claim.Main
+- `CFM.Eight.harmonic_scale` (theorem) in Research.Claim.Main
+- `CFM.Eight.harmonic_coords` (theorem) in Research.Claim.Main
+- `CFM.Eight.cos_sin_circle` (theorem) in Research.Claim.Main
+- `CFM.Eight.circle_phases` (theorem) in Research.Claim.Main
+- `CFM.Eight.HasPeakAtMost` (def) in Research.Claim.Main
+- `CFM.Eight.unitWave_add_int` (theorem) in Research.Claim.Main
+- `CFM.Eight.angular_wave_in_period` (theorem) in Research.Claim.Main
+- `CFM.Eight.period_iff` (theorem) in Research.Claim.Main
+- `CFM.Eight.peak` (def) in Research.Claim.Main
+- `CFM.Eight.peak_isGreatest` (theorem) in Research.Claim.Main
+- `CFM.Eight.peak_attains` (theorem) in Research.Claim.Main
+- `CFM.Eight.peak_le_iff` (theorem) in Research.Claim.Main
+- `CFM.Eight.rms` (def) in Research.Claim.Main
+- `CFM.Eight.crestFactor` (def) in Research.Claim.Main
+- `CFM.Eight.cosMode` (def) in Research.Claim.Main
+- `CFM.Eight.integral_cos_mode` (theorem) in Research.Claim.Main
+- `CFM.Eight.sinMode` (def) in Research.Claim.Main
+- `CFM.Eight.integral_sin_product` (theorem) in Research.Claim.Main
+- `CFM.Eight.meanSquare_eq` (theorem) in Research.Claim.Main
+- `CFM.Eight.rms_eq` (theorem) in Research.Claim.Main
+- `CFM.Eight.optimalPeak` (def) in Research.Claim.Main
+- `CFM.Eight.optimalCrestFactor` (def) in Research.Claim.Main
+- `CFM.Eight.crestFactor_eq` (theorem) in Research.Claim.Main
+- `CFM.Eight.sin_shift` (theorem) in Research.Claim.Main
+- `CFM.Eight.cos_shift` (theorem) in Research.Claim.Main
+- `CFM.Eight.tc` (def) in Research.Claim.Main
+- `CFM.Eight.ts` (def) in Research.Claim.Main
+- `CFM.Eight.waveOf_transform` (theorem) in Research.Claim.Main
+- `CFM.Eight.bound_transform` (theorem) in Research.Claim.Main
+- `CFM.Eight.transform_twice` (theorem) in Research.Claim.Main
+- `CFM.Eight.Cover.P` (def) in Research.Claim.Main
+- `CFM.Eight.Cover.X` (def) in Research.Claim.Main
+- `CFM.Eight.Cover.X2` (def) in Research.Claim.Main
+- `CFM.Eight.Cover.X3` (def) in Research.Claim.Main
+- `CFM.Eight.Cover.WM` (def) in Research.Claim.Main
+- `CFM.Eight.Cover.X2_eq` (theorem) in Research.Claim.Main
+- ... and 5732 more
 
 ### elliptic-logarithms-lean (+12148)
 
@@ -2378,60 +2697,6 @@
 - `Erdos513.SpecialPairsCert.check_cells_12_1` (theorem) in Erdos513UpperBound.SpecialPairsCert
 - ... and 528 more
 
-### erdos-gyarfas-f44-f56-logarithmic-upper-bounds (+397)
-
-- `ErdosGyarfas.Cherry` (structure) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.nodes` (def) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.first` (def) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.second` (def) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.hue` (def) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.different` (theorem) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.ext_edges` (theorem) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.endpoints` (theorem) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.rigid` (theorem) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.entire` (theorem) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.meeting_pair` (theorem) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.Cherry.from_incident` (theorem) in lean.ErdosGyarfas.Cherry
-- `ErdosGyarfas.FiveSix.gap_threshold` (theorem) in lean.ErdosGyarfas.FiveSixCluster
-- `ErdosGyarfas.FiveSix.scales` (theorem) in lean.ErdosGyarfas.FiveSixCluster
-- `ErdosGyarfas.FiveSix.Frame` (structure) in lean.ErdosGyarfas.FiveSixCluster
-- `ErdosGyarfas.FiveSix.frame_exists` (theorem) in lean.ErdosGyarfas.FiveSixCluster
-- `ErdosGyarfas.FiveSix.Relation` (def) in lean.ErdosGyarfas.FiveSixArcs
-- `ErdosGyarfas.FiveSix.arc_relation` (theorem) in lean.ErdosGyarfas.FiveSixArcs
-- `ErdosGyarfas.FiveSix.column_location` (theorem) in lean.ErdosGyarfas.FiveSixArcs
-- `ErdosGyarfas.Grid.Point` (abbrev) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.x` (def) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.x_inj` (theorem) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.height` (def) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.height_comm` (theorem) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.slope` (def) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.diff_nonzero` (theorem) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.slope_spec` (theorem) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.slope_comm` (theorem) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.fan` (theorem) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.midpoint` (def) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.twice_midpoint` (theorem) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.two_ne` (theorem) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.Grid.checkerboard` (theorem) in lean.ErdosGyarfas.GridAlgebra
-- `ErdosGyarfas.FiveSix.bandConst` (abbrev) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.paletteCap` (abbrev) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.log2_lt_of_lt_pow` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.band_bounds` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.pack2` (def) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.pack2_inj` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.two_add_lt_mul` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.packBands` (def) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.packBands_inj` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.packBandsFin` (def) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.packBandsFin_eq` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.encodeBand` (def) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.encodeBand_inj` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.encode56` (def) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.encode56_comm` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.encode56_inj` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- `ErdosGyarfas.FiveSix.card_join3` (theorem) in lean.ErdosGyarfas.FiveSixGrid
-- ... and 347 more
-
 ### erdos-logarithmic-representations (+1250)
 
 - `TriangularThree.solutions` (def) in palomar.TriangularThree
@@ -2486,6 +2751,60 @@
 - `LogBound.live_block_count` (theorem) in palomar.BlockTables
 - ... and 1200 more
 
+### extremal-sine-sums (+2716)
+
+- `formatList` (def) in Run
+- `main` (def) in Run
+- `SinSum.FourCover.check_6_0` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourCover.check_6_1` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourCover.check_6_2` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourCover.check_6_3` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourCover.check_6_4` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourCover.check_6_5` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourCover.check_6_6` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourCover.check_6_7` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourCover.check_6_8` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourCover.covered6` (theorem) in SinSum.FourCoverCheck6
+- `SinSum.FourScreen.bits` (def) in SinSum.FourFast
+- `SinSum.FourScreen.lookup` (def) in SinSum.FourFast
+- `SinSum.FourScreen.quickLower` (def) in SinSum.FourFast
+- `SinSum.FourScreen.check` (def) in SinSum.FourFast
+- `SinSum.FourScreen.chunk0` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk1` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk2` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk3` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk4` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk5` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk6` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk7` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk8` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk9` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk10` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk11` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk12` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk13` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk14` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.chunk15` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.quickLower_eq` (theorem) in SinSum.FourFast
+- `SinSum.FourScreen.quickToken` (def) in SinSum.FourFast
+- `SinSum.FourScreen.quickCell` (def) in SinSum.FourFast
+- `SinSum.FourScreen.quickRow` (def) in SinSum.FourFast
+- `SinSum.FourScreen.quickRow_eq` (theorem) in SinSum.FourFast
+- `SinSum.RootInterval.rawCoeff` (def) in SinSum.ReducedRootArithmetic
+- `SinSum.RootInterval.rawDegree` (def) in SinSum.ReducedRootArithmetic
+- `SinSum.RootInterval.rawDegree_spec` (theorem) in SinSum.ReducedRootArithmetic
+- `SinSum.RootInterval.monicLower` (def) in SinSum.ReducedRootArithmetic
+- `SinSum.RootInterval.monicLower_root` (theorem) in SinSum.ReducedRootArithmetic
+- `SinSum.RootInterval.coeffs_ofFn` (theorem) in SinSum.ReducedRootArithmetic
+- `SinSum.RootInterval.horner_eq_eval` (theorem) in SinSum.ReducedRootArithmetic
+- `SinSum.RootInterval.represents_at_root` (theorem) in SinSum.ReducedRootArithmetic
+- `SinSum.RootInterval.arithmeticOfRoot` (def) in SinSum.ReducedRootArithmetic
+- `SinSum.RootInterval.arithmeticOfRoot_valid` (theorem) in SinSum.ReducedRootArithmetic
+- `SinSum.integerCircle` (def) in SinSum.OpenLevel
+- `SinSum.mean_fourier_eq_zero` (theorem) in SinSum.OpenLevel
+- `SinSum.integral_mFourier_ne_zero` (theorem) in SinSum.OpenLevel
+- ... and 2666 more
+
 ### fast-ecdlp (+6364)
 
 - `ECDLP.subexponentialRate` (theorem) in lean.Solution
@@ -2539,6 +2858,60 @@
 - `ECDLP.L113.encodeNat_bit` (theorem) in v2.lean.ECDLPv2.L113_Out
 - `ECDLP.L113.encodeNat_eq_ofFn` (theorem) in v2.lean.ECDLPv2.L113_Out
 - ... and 6314 more
+
+### five-harmonic-crest-factor-lean (+2111)
+
+- `CFM.Five.unitWave` (def) in Research.Claim.Main
+- `CFM.Five.wave` (def) in Research.Claim.Main
+- `CFM.Five.HasPeakAtMost` (def) in Research.Claim.Main
+- `CFM.Five.envelope` (def) in Research.Claim.Main
+- `CFM.Five.unitWave_gauge` (theorem) in Research.Claim.Main
+- `CFM.Five.paired_abs` (theorem) in Research.Claim.Main
+- `CFM.Five.paired_wave` (theorem) in Research.Claim.Main
+- `CFM.Five.wave_upper_iff` (theorem) in Research.Claim.Main
+- `CFM.Five.chartCos` (def) in Research.Claim.Main
+- `CFM.Five.chartSin` (def) in Research.Claim.Main
+- `CFM.Five.chart_circle` (theorem) in Research.Claim.Main
+- `CFM.Five.chart_inverse` (theorem) in Research.Claim.Main
+- `CFM.Five.harmonic_trig` (theorem) in Research.Claim.Main
+- `CFM.Five.harmonic_scale` (theorem) in Research.Claim.Main
+- `CFM.Five.harmonic_coords` (theorem) in Research.Claim.Main
+- `CFM.Five.modeTerm` (def) in Research.Claim.Main
+- `CFM.Five.waveNumerator` (def) in Research.Claim.Main
+- `CFM.Five.wave_numerator` (theorem) in Research.Claim.Main
+- `CFM.Five.D` (def) in Research.Claim.Main
+- `CFM.Five.U` (def) in Research.Claim.Main
+- `CFM.Five.V` (def) in Research.Claim.Main
+- `CFM.Five.Q` (def) in Research.Claim.Main
+- `CFM.Five.Qr` (def) in Research.Claim.Main
+- `CFM.Five.D_pos` (theorem) in Research.Claim.Main
+- `CFM.Five.circle_phases` (theorem) in Research.Claim.Main
+- `CFM.Five.wave_chart` (theorem) in Research.Claim.Main
+- `CFM.Five.wave_chart_reciprocal` (theorem) in Research.Claim.Main
+- `CFM.Five.wave_chart_excluded` (theorem) in Research.Claim.Main
+- `CFM.Five.wave_reciprocal_excluded` (theorem) in Research.Claim.Main
+- `CFM.Five.PhaseCircles` (def) in Research.Claim.Main
+- `CFM.Five.Feasible` (def) in Research.Claim.Main
+- `CFM.Five.cos_sin_circle` (theorem) in Research.Claim.Main
+- `CFM.Five.feasible_iff_angular` (theorem) in Research.Claim.Main
+- `CFM.Five.MixedBounds` (def) in Research.Claim.Main
+- `CFM.Five.mixedBounds_iff_angular` (theorem) in Research.Claim.Main
+- `CFM.Five.feasible_iff_mixedBounds` (theorem) in Research.Claim.Main
+- `CFM.Five.unitWave_add_int` (theorem) in Research.Claim.Main
+- `CFM.Five.angular_wave_in_period` (theorem) in Research.Claim.Main
+- `CFM.Five.feasible_iff_period` (theorem) in Research.Claim.Main
+- `CFM.Five.feasible_iff_exists_phases` (theorem) in Research.Claim.Main
+- `CFM.Five.derivativeMode` (def) in Research.Claim.Main
+- `CFM.Five.derivativeNumerator` (def) in Research.Claim.Main
+- `CFM.Five.R` (def) in Research.Claim.Main
+- `CFM.Five.Rr` (def) in Research.Claim.Main
+- `CFM.Five.Contact.Vec` (abbrev) in Research.Claim.Main
+- `CFM.Five.Contact.lower` (def) in Research.Claim.Main
+- `CFM.Five.Contact.upper` (def) in Research.Claim.Main
+- `CFM.Five.Contact.InBox` (def) in Research.Claim.Main
+- `CFM.Five.Contact.contactValue` (def) in Research.Claim.Main
+- `CFM.Five.Contact.contactValueReciprocal` (def) in Research.Claim.Main
+- ... and 2061 more
 
 ### four-squares-modular-forms (+12)
 
@@ -2702,6 +3075,57 @@
 - `Gamma1Density.parityChars` (def) in lean.Gamma1Density.PrimParityBounds
 - ... and 2785 more
 
+### green-82-upper-bound-lean (+48)
+
+- `Green82.ncard_le_of_forall_finset_card_le` (lemma) in Solution
+- `Green82.finset_prod_le_prod_of_nonneg` (lemma) in Solution
+- `Green82.dirichletCos` (def) in Solution
+- `Green82.dirichletCos_eq_sin_div` (lemma) in Solution
+- `Green82.exists_finset_deriv_zeros_of_zeros` (lemma) in Solution
+- `Green82.abs_le_of_zeros_in_Icc` (lemma) in Solution
+- `Green82.invSinPoly` (def) in Solution
+- `Green82.iteratedDeriv_invSinHalf` (lemma) in Solution
+- `Green82.exists_bound_iteratedDeriv_invSinHalf` (lemma) in Solution
+- `Green82.sinDeriv` (def) in Solution
+- `Green82.hasDerivAt_sinDeriv` (lemma) in Solution
+- `Green82.iteratedDeriv_sin_mul` (lemma) in Solution
+- `Green82.abs_sinDeriv_le_one` (lemma) in Solution
+- `Green82.exists_abs_sin_ge_quarter_len` (lemma) in Solution
+- `Green82.exists_abs_sinDeriv_ge_quarter_len` (lemma) in Solution
+- `Green82.epsCos` (def) in Solution
+- `Green82.contDiff_dirichletCos` (lemma) in Solution
+- `Green82.iteratedDeriv_const_of_pos` (lemma) in Solution
+- `Green82.contDiff_iteratedDeriv_add` (lemma) in Solution
+- `Green82.iteratedDeriv_comp_iteratedDeriv` (lemma) in Solution
+- `Green82.contDiff_epsCos` (lemma) in Solution
+- `Green82.abs_iteratedDeriv_cos_mul` (lemma) in Solution
+- `Green82.abs_iteratedDeriv_epsCos_le` (lemma) in Solution
+- `Green82.exists_dirichlet_deriv_bounds` (lemma) in Solution
+- `Green82.exists_short_interval_zeros_le_six` (lemma) in Solution
+- `Green82.complex_factor_zeros` (lemma) in Solution
+- `Green82.norm_complex_cos_le_exp` (lemma) in Solution
+- `Green82.near_zero_roots_bound` (lemma) in Solution
+- `Green82.dangerSet` (def) in Solution
+- `Green82.measurableSet_dangerSet` (lemma) in Solution
+- `Green82.zero_mem_dangerSet` (lemma) in Solution
+- `Green82.oddSinPoly` (def) in Solution
+- `Green82.oddSinPoly_eval` (lemma) in Solution
+- `Green82.oddSinPoly_natDegree_le` (lemma) in Solution
+- `Green82.oddSinPoly_eval_zero` (lemma) in Solution
+- `Green82.boundary_zeros_card_le` (lemma) in Solution
+- `Green82.zeros_on_far_interval_bound` (lemma) in Solution
+- `Green82.fejer_kernel_integral` (lemma) in Solution
+- `Green82.rademacher_cos_sum` (lemma) in Solution
+- `Green82.abs_cos_le_exp_neg_sq_div_four` (lemma) in Solution
+- `Green82.sum_cos_sq_ge` (lemma) in Solution
+- `Green82.exists_good_eps_measure` (lemma) in Solution
+- `Green82.dirichlet_zeros_on_Ico_card_le` (lemma) in Solution
+- `Green82.exists_threshold_N0` (lemma) in Solution
+- `Green82.build_perturbed_set` (lemma) in Solution
+- `Green82.zeros_on_Ico_from_Icc_pi` (lemma) in Solution
+- `Green82.large_N_upper_bound` (lemma) in Solution
+- `Green82.green_82_upper_bound` (theorem) in Solution
+
 ### green-open-problem-82-lean (+193)
 
 - `Green82.green_82_lower_bound` (theorem) in Solution
@@ -2755,6 +3179,60 @@
 - `OMA.G82.abs_weighted_diff_le` (theorem) in GreenOpenProblem82.Proof
 - `OMA.G82.abs_sin_sum_div_le` (theorem) in GreenOpenProblem82.Proof
 - ... and 143 more
+
+### hadamard-cosine-sampling-universality (+299)
+
+- `SamplingBP.queryVec` (def) in lean.SamplingBP.Variance
+- `SamplingBP.diagStat` (def) in lean.SamplingBP.Variance
+- `SamplingBP.sum_queryVec_sq` (theorem) in lean.SamplingBP.Variance
+- `SamplingBP.expect_diagStat_bernoulli` (theorem) in lean.SamplingBP.Variance
+- `SamplingBP.variance_diagStat_bernoulli` (theorem) in lean.SamplingBP.Variance
+- `SamplingBP.expect_diagStat_fixedCount` (theorem) in lean.SamplingBP.Variance
+- `SamplingBP.variance_diagStat_fixedCount` (theorem) in lean.SamplingBP.Variance
+- `SamplingBP.exists_queryVec_eq_single` (theorem) in lean.SamplingBP.Variance
+- `SamplingBP.variance_diagStat_single` (theorem) in lean.SamplingBP.Variance
+- `SamplingBP.TransformSeq.signedMatrix` (def) in lean.SamplingBP.Variance
+- `SamplingBP.TransformSeq.DiagStatTendsToBernoulli` (def) in lean.SamplingBP.Variance
+- `SamplingBP.TransformSeq.DiagStatTendsToFixedCount` (def) in lean.SamplingBP.Variance
+- `SamplingBP.fixedCountWeight` (def) in lean.SamplingBP.Masks
+- `SamplingBP.bernoulliWeight` (def) in lean.SamplingBP.Masks
+- `SamplingBP.prob` (def) in lean.SamplingBP.Masks
+- `SamplingBP.prob₂` (def) in lean.SamplingBP.Masks
+- `SamplingBP.expect` (def) in lean.SamplingBP.Masks
+- `SamplingBP.variance` (def) in lean.SamplingBP.Masks
+- `SamplingBP.l1` (def) in lean.SamplingBP.BP
+- `SamplingBP.UniqueMin` (def) in lean.SamplingBP.BP
+- `SamplingBP.StrictlyBeaten` (def) in lean.SamplingBP.BP
+- `SamplingBP.Success` (def) in lean.SamplingBP.BP
+- `SamplingBP.StrictFailure` (def) in lean.SamplingBP.BP
+- `SamplingBP.derivD` (def) in lean.SamplingBP.BP
+- `SamplingBP.necessity_fixedCount` (theorem) in lean.SamplingBP.Theorems
+- `SamplingBP.necessity_bernoulli` (theorem) in lean.SamplingBP.Theorems
+- `SamplingBP.necessity_bernoulli_rates` (theorem) in lean.SamplingBP.Theorems
+- `SamplingBP.failure_fixedCount_of_not_diffuse` (theorem) in lean.SamplingBP.Theorems
+- `SamplingBP.failure_bernoulli_of_not_diffuse` (theorem) in lean.SamplingBP.Theorems
+- `SamplingBP.diagnostic_iff_diffuse_bernoulli` (theorem) in lean.SamplingBP.Theorems
+- `SamplingBP.diagnostic_iff_diffuse_fixedCount` (theorem) in lean.SamplingBP.Theorems
+- `SamplingBP.derivD_le_l1_add_sub` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.exists_step_l1_eq` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.uniqueMin_signedTarget_iff` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.strictlyBeaten_signedTarget_iff` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.success_iff` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.strictFailure_iff` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.success_of_rows_univ` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.inKernel_smul_row` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.derivD_neg_row_le` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.strictFailure_of_omitted_row` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.not_success_of_omitted_row` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.one_sub_le_prob_strictFailure` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.prob_success_le` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.fixedCountWeight_nonneg` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.sum_fixedCountWeight` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.bernoulliWeight_nonneg` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.sum_bernoulliWeight` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.prob_mem_fixedCount` (theorem) in lean.SamplingBP.Lemmas
+- `SamplingBP.prob_mem_bernoulli` (theorem) in lean.SamplingBP.Lemmas
+- ... and 249 more
 
 ### heights (+884)
 
@@ -3134,6 +3612,60 @@
 - `Kourovka18105.FiniteSlices.parameterSlice` (def) in proof.WilsonFiniteSlices
 - ... and 41 more
 
+### lattice-mimics (+4692)
+
+- `Work2.W8.inverseWeight` (def) in Work2.W8Positive
+- `Work2.W8.pairing` (def) in Work2.W8Positive
+- `Work2.W8.sinePairing` (def) in Work2.W8Positive
+- `Work2.W8.inverseWeight_eq_fourierInv` (theorem) in Work2.W8Positive
+- `Work2.W8.integrable_wave` (theorem) in Work2.W8Positive
+- `Work2.W8.continuous_inverseWeight` (theorem) in Work2.W8Positive
+- `Work2.W8.norm_inverseWeight_le` (theorem) in Work2.W8Positive
+- `Work2.W8.inverseWeight_zero` (theorem) in Work2.W8Positive
+- `Work2.W8.inverseWeight_sub` (theorem) in Work2.W8Positive
+- `Work2.W8.inverseWeight_reflect` (theorem) in Work2.W8Positive
+- `Work2.W8.modulation_product` (theorem) in Work2.W8Positive
+- `Work2.W8.field` (def) in Work2.W8Positive
+- `Work2.W8.field_sq` (theorem) in Work2.W8Positive
+- `Work2.W8.finite_square` (theorem) in Work2.W8Positive
+- `Work2.W8.finite_square_nonnegative` (theorem) in Work2.W8Positive
+- `Work2.W8.overlap` (def) in Work2.W8Positive
+- `Work2.W8.tent` (def) in Work2.W8Positive
+- `Work2.W8.overlap_volume` (theorem) in Work2.W8Positive
+- `Work2.W8.overlap_eq_tent` (theorem) in Work2.W8Positive
+- `Work2.W8.tent_le_one` (theorem) in Work2.W8Positive
+- `Work2.W8.tendsto_tent` (theorem) in Work2.W8Positive
+- `Work2.W8.tent_limit` (theorem) in Work2.W8Positive
+- `Work2.Cutoffs.inverse` (def) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.inverse_eq_fourierInv` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.mod_integrable` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.modulation_sub_mul` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.inverse_convolution` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.inverse_zero` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.inverse_halfbox` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.inverse_window` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.inverse_edge` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.edge_cardinal` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.window_compact` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.window_smooth` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.bump` (def) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.smoothKernel` (def) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.smoothKernel_smooth` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.freqTest` (def) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.physicalTest` (def) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.physicalTest_apply` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.physicalTest_fourier` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.physicalTest_band` (theorem) in Work2.W8CutoffFourier
+- `Work2.Cutoffs.physicalTest_real` (theorem) in Work2.W8CutoffFourier
+- `Work2.Model.deriv_projection` (theorem) in Work2.PairProduct
+- `Work2.Model.product_term` (theorem) in Work2.PairProduct
+- `Work2.Model.externalProduct` (def) in Work2.PairProduct
+- `Work2.Model.anchorShear` (def) in Work2.PairProduct
+- `Work2.Model.anchoredPair` (def) in Work2.PairProduct
+- `Work2.Arithmetic.momentWeight` (def) in Work2.W9MomentMajorant
+- `Work2.Arithmetic.momentMajorant` (def) in Work2.W9MomentMajorant
+- ... and 4642 more
+
 ### lean-bessel (+199)
 
 - `Bessel.mul_exp_neg_le` (theorem) in Bessel.ODEAnchors
@@ -3218,6 +3750,45 @@
 - `Z_is_Conn` (lemma) in keeptrack
 - `T_is_onn` (theorem) in keeptrack
 - `T_isconn_not_path_conn` (theorem) in keeptrack
+
+### litt-1-eisenstein-algebraic-ode (+36)
+
+- `EisensteinProofs.zAdjoinInv` (abbrev) in EisensteinProofs
+- `EisensteinProofs.intCast_mem_zAdjoinInv` (lemma) in EisensteinProofs
+- `EisensteinProofs.natCast_mem_zAdjoinInv` (lemma) in EisensteinProofs
+- `EisensteinProofs.inv_natCast_mem_zAdjoinInv` (lemma) in EisensteinProofs
+- `EisensteinProofs.mem_zAdjoinInv_of_den_dvd` (lemma) in EisensteinProofs
+- `EisensteinProofs.coeff_algebraMap_poly` (lemma) in EisensteinProofs
+- `EisensteinProofs.algebraMap_poly_injective` (lemma) in EisensteinProofs
+- `EisensteinProofs.exists_min_annihilator` (lemma) in EisensteinProofs
+- `EisensteinProofs.polyDenProd` (def) in EisensteinProofs
+- `EisensteinProofs.polyDenProd_ne_zero` (lemma) in EisensteinProofs
+- `EisensteinProofs.den_dvd_polyDenProd` (lemma) in EisensteinProofs
+- `EisensteinProofs.poly2DenProd` (def) in EisensteinProofs
+- `EisensteinProofs.poly2DenProd_ne_zero` (lemma) in EisensteinProofs
+- `EisensteinProofs.den_dvd_poly2DenProd` (lemma) in EisensteinProofs
+- `EisensteinProofs.rat_mul_nat_eq_intCast` (lemma) in EisensteinProofs
+- `EisensteinProofs.exists_cleared_annihilator` (lemma) in EisensteinProofs
+- `EisensteinProofs.isIntegralSeries` (def) in EisensteinProofs
+- `EisensteinProofs.isIntegralSeries_zero` (lemma) in EisensteinProofs
+- `EisensteinProofs.isIntegralSeries_one` (lemma) in EisensteinProofs
+- `EisensteinProofs.isIntegralSeries_add` (lemma) in EisensteinProofs
+- `EisensteinProofs.isIntegralSeries_mul` (lemma) in EisensteinProofs
+- `EisensteinProofs.isIntegralSeries_pow` (lemma) in EisensteinProofs
+- `EisensteinProofs.isIntegralSeries_sum` (lemma) in EisensteinProofs
+- `EisensteinProofs.isIntegralSeries_eval` (lemma) in EisensteinProofs
+- `EisensteinProofs.eqUpTo` (def) in EisensteinProofs
+- `EisensteinProofs.eqUpTo_refl` (lemma) in EisensteinProofs
+- `EisensteinProofs.eqUpTo_add` (lemma) in EisensteinProofs
+- `EisensteinProofs.eqUpTo_mul` (lemma) in EisensteinProofs
+- `EisensteinProofs.eqUpTo_pow` (lemma) in EisensteinProofs
+- `EisensteinProofs.eqUpTo_sum` (lemma) in EisensteinProofs
+- `EisensteinProofs.eqUpTo_eval` (lemma) in EisensteinProofs
+- `EisensteinProofs.coeff_X_pow_mul_eq_zero_of_lt` (lemma) in EisensteinProofs
+- `EisensteinProofs.coeff_X_pow_mul_add` (lemma) in EisensteinProofs
+- `LamLitt.ℤAdjoinInvNat` (def) in Challenge
+- `LamLitt.IsCoeffIntegralAdjointInvNat` (def) in Challenge
+- `LamLitt.lam_litt.variants.eisenstein` (theorem) in Solution
 
 ### logarithm-measure (+7241)
 
@@ -3517,18 +4088,6 @@
 - `SchurFormal.NativeControl.fraction_resources_div` (theorem) in Schur.NativeFractionResources
 - ... and 8079 more
 
-### logarithmic-prime-orders (+9)
-
-- `OrderTransfer.sum_divide` (theorem) in lean.OrderTransfer
-- `OrderTransfer.twice_event_le` (theorem) in lean.OrderTransfer
-- `OrderTransfer.normalized_l1_exact` (theorem) in lean.OrderTransfer
-- `OrderTransfer.normalized_l1` (theorem) in lean.OrderTransfer
-- `OrderTransfer.normalized_event` (theorem) in lean.OrderTransfer
-- `OrderTransfer.push` (def) in lean.OrderTransfer
-- `OrderTransfer.push_total` (theorem) in lean.OrderTransfer
-- `OrderTransfer.reroute_l1` (theorem) in lean.OrderTransfer
-- `OrderTransfer.reroute_event` (theorem) in lean.OrderTransfer
-
 ### logarithmicrigidity (+1418)
 
 - `LogarithmicRigidity.algebraic_limit_cycles_nondicritical_foliations` (theorem) in LogarithmicRigidity.HeadlineTheorems
@@ -3616,7 +4175,61 @@
 - `LSeriesConv.finsetProd_trivialAt` (lemma) in LSeriesConv.EulerAtPrime
 - `LSeriesConv.eulerProduct_apply_prime_pow` (theorem) in LSeriesConv.EulerAtPrime
 
-### mathlib4 (+13720)
+### lubin-conjecture-lean (+5207)
+
+- `Lubin.Disc.Pair.Circles.wild_different` (theorem) in Lubin.DigitsWild
+- `Lubin.Disc.Pair.Circles.twice_exponent` (theorem) in Lubin.DigitsWild
+- `Lubin.Disc.Pair.Circles.wild_bound` (theorem) in Lubin.DigitsWild
+- `Lubin.QuadraticModel.dvd_four` (theorem) in Lubin.DyadicIntegral
+- `Lubin.complete_model` (theorem) in Lubin.DyadicIntegral
+- `Lubin.Disc.Pair.quadratic_iff` (theorem) in Lubin.DyadicIntegral
+- `Lubin.Covering.marked_motion` (theorem) in Lubin.CoveringMarked
+- `Lubin.Geometry.prime_radii` (theorem) in Lubin.WildSmall
+- `Lubin.Pair.theoremC_prime_degree` (theorem) in Lubin.WildSmall
+- `Lubin.Pair.prime_degree_transition` (theorem) in Lubin.WildSmall
+- `Lubin.Pair.theoremA_prime_degree` (theorem) in Lubin.WildSmall
+- `Lubin.Pair.wild_prime_transition` (theorem) in Lubin.KummerPrime
+- `Lubin.Pair.theoremA_prime_content_one` (theorem) in Lubin.KummerPrime
+- `Lubin.Gauss.Rows.baseRing` (def) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.nextRing` (def) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.identity_row` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.cur_constant` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.next_constant` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.next_scalar` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.next_composed` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.stage` (def) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.kernelRing` (def) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.stage_constant` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.stage_composed` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.stage_scalar` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.kernel_stable` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.Admissible` (structure) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.Admissible.mem_stage` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.Admissible.endomorphism` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.Admissible.compose` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.kernel_width` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.Admissible.scalar_identity` (lemma) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.Admissible.lower_factor` (theorem) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.Model.Acts.intersection` (theorem) in Lubin.DeepFullKernel
+- `Lubin.Gauss.Rows.model_admissible` (theorem) in Lubin.DeepFullKernel
+- `Lubin.intermediateNormedAlgebra` (instance) in Lubin.RamificationSubfield
+- `Lubin.unramified_core` (theorem) in Lubin.RamificationSubfield
+- `Lubin.Gauss.fixed_coefficient` (theorem) in Lubin.CoveringCross
+- `Lubin.Gauss.denominator_compact` (theorem) in Lubin.CoveringCross
+- `Lubin.Gauss.primitive_or_one` (theorem) in Lubin.GenericInertiaDetection
+- `Lubin.Gauss.fixed_powers` (theorem) in Lubin.GenericInertiaDetection
+- `Lubin.Gauss.moved_coefficient` (theorem) in Lubin.GenericInertiaDetection
+- `Lubin.Gauss.TaylorLift.Section.Coordinate.detect` (theorem) in Lubin.GenericInertiaDetection
+- `Lubin.graph` (def) in Lubin.LogGraph
+- `Lubin.coeff_graph` (theorem) in Lubin.LogGraph
+- `Lubin.coeff_mul_pow_zero` (theorem) in Lubin.LogGraph
+- `Lubin.coeff_graph_of_le` (theorem) in Lubin.LogGraph
+- `Lubin.coeff_mul_graph` (theorem) in Lubin.LogGraph
+- `Lubin.graph_step` (theorem) in Lubin.LogGraph
+- `Lubin.Gauss.Etale.extend` (theorem) in Lubin.GenericEtaleTaylor
+- ... and 5157 more
+
+### mathlib4 (+13806)
 
 - `AEMeasurable.ccos` (theorem) in Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
 - `AEMeasurable.ccosh` (theorem) in Mathlib.MeasureTheory.Function.SpecialFunctions.Basic
@@ -3668,7 +4281,7 @@
 - `AddChar.expect_eq_zero_iff_ne_zero` (theorem) in Mathlib.Analysis.Fourier.FiniteAbelian.Orthogonality
 - `AddChar.expect_ne_zero_iff_eq_zero` (theorem) in Mathlib.Analysis.Fourier.FiniteAbelian.Orthogonality
 - `AddChar.forall_apply_eq_zero` (theorem) in Mathlib.Analysis.Fourier.FiniteAbelian.PontryaginDuality
-- ... and 13670 more
+- ... and 13756 more
 
 ### mathoverflow-180069 (+85)
 
@@ -4092,6 +4705,60 @@
 - `NeumannCosineAudit.NeumannCosine.Coefficients.summable_norm_cosineCoeff` (theorem) in NeumannCosine.Solution
 - ... and 194 more
 
+### nine-harmonic-crest-factor-lean (+7106)
+
+- `CFM.Nine.unitWave` (def) in Research.Claim.Main
+- `CFM.Nine.wave` (def) in Research.Claim.Main
+- `CFM.Nine.waveOf` (def) in Research.Claim.Main
+- `CFM.Nine.rel` (def) in Research.Claim.Main
+- `CFM.Nine.rel_zero` (theorem) in Research.Claim.Main
+- `CFM.Nine.wave_eq` (theorem) in Research.Claim.Main
+- `CFM.Nine.sqrt_pos` (theorem) in Research.Claim.Main
+- `CFM.Nine.unitWave_gauge` (theorem) in Research.Claim.Main
+- `CFM.Nine.chartCos` (def) in Research.Claim.Main
+- `CFM.Nine.chartSin` (def) in Research.Claim.Main
+- `CFM.Nine.chart_circle` (theorem) in Research.Claim.Main
+- `CFM.Nine.chart_inverse` (theorem) in Research.Claim.Main
+- `CFM.Nine.harmonic` (def) in Research.Claim.Main
+- `CFM.Nine.harmonic_trig` (theorem) in Research.Claim.Main
+- `CFM.Nine.harmonic_scale` (theorem) in Research.Claim.Main
+- `CFM.Nine.harmonic_coords` (theorem) in Research.Claim.Main
+- `CFM.Nine.cos_sin_circle` (theorem) in Research.Claim.Main
+- `CFM.Nine.circle_phases` (theorem) in Research.Claim.Main
+- `CFM.Nine.HasPeakAtMost` (def) in Research.Claim.Main
+- `CFM.Nine.unitWave_add_int` (theorem) in Research.Claim.Main
+- `CFM.Nine.angular_wave_in_period` (theorem) in Research.Claim.Main
+- `CFM.Nine.period_iff` (theorem) in Research.Claim.Main
+- `CFM.Nine.peak` (def) in Research.Claim.Main
+- `CFM.Nine.peak_isGreatest` (theorem) in Research.Claim.Main
+- `CFM.Nine.peak_attains` (theorem) in Research.Claim.Main
+- `CFM.Nine.peak_le_iff` (theorem) in Research.Claim.Main
+- `CFM.Nine.rms` (def) in Research.Claim.Main
+- `CFM.Nine.crestFactor` (def) in Research.Claim.Main
+- `CFM.Nine.cosMode` (def) in Research.Claim.Main
+- `CFM.Nine.integral_cos_mode` (theorem) in Research.Claim.Main
+- `CFM.Nine.sinMode` (def) in Research.Claim.Main
+- `CFM.Nine.integral_sin_product` (theorem) in Research.Claim.Main
+- `CFM.Nine.meanSquare_eq` (theorem) in Research.Claim.Main
+- `CFM.Nine.rms_eq` (theorem) in Research.Claim.Main
+- `CFM.Nine.optimalPeak` (def) in Research.Claim.Main
+- `CFM.Nine.optimalCrestFactor` (def) in Research.Claim.Main
+- `CFM.Nine.crestFactor_eq` (theorem) in Research.Claim.Main
+- `CFM.Nine.sin_shift` (theorem) in Research.Claim.Main
+- `CFM.Nine.cos_shift` (theorem) in Research.Claim.Main
+- `CFM.Nine.tc` (def) in Research.Claim.Main
+- `CFM.Nine.ts` (def) in Research.Claim.Main
+- `CFM.Nine.waveOf_transform` (theorem) in Research.Claim.Main
+- `CFM.Nine.bound_transform` (theorem) in Research.Claim.Main
+- `CFM.Nine.transform_twice` (theorem) in Research.Claim.Main
+- `CFM.Nine.Cover.P` (def) in Research.Claim.Main
+- `CFM.Nine.Cover.X` (def) in Research.Claim.Main
+- `CFM.Nine.Cover.X2` (def) in Research.Claim.Main
+- `CFM.Nine.Cover.X3` (def) in Research.Claim.Main
+- `CFM.Nine.Cover.WM` (def) in Research.Claim.Main
+- `CFM.Nine.Cover.X2_eq` (theorem) in Research.Claim.Main
+- ... and 7056 more
+
 ### oeis-a097913 (+455)
 
 - `OeisA097913.IsUnimodularGram` (def) in Challenge
@@ -4254,6 +4921,60 @@
 - `DirichletCharacter.mul_conductor_eq_mul_conductor` (lemma) in PadicLFunctions4.DirCharDvdCondMul
 - ... and 332 more
 
+### paper_bugeaud_padic_logarithms (+1018)
+
+- `BugeaudPadicLogs.logPlus` (def) in lean.BugeaudPadicLogs.Defs
+- `BugeaudPadicLogs.weilHeight` (def) in lean.BugeaudPadicLogs.Defs
+- `BugeaudPadicLogs.weilHeightStar` (def) in lean.BugeaudPadicLogs.Defs
+- `BugeaudPadicLogs.padicOrd` (def) in lean.BugeaudPadicLogs.Defs
+- `BugeaudPadicLogs.ramificationIdxOver` (def) in lean.BugeaudPadicLogs.Defs
+- `BugeaudPadicLogs.padicValNormalized` (def) in lean.BugeaudPadicLogs.Defs
+- `BugeaudPadicLogs.IsLocalCongOne` (def) in lean.BugeaudPadicLogs.Defs
+- `BugeaudPadicLogs.IsPrimitiveVec` (def) in lean.BugeaudPadicLogs.Defs
+- `BugeaudPadicLogs.NotRootOfUnity` (def) in lean.BugeaudPadicLogs.Defs
+- `BugeaudPadicLogs.thm_padic_lattice` (theorem) in lean.BugeaudPadicLogs.Paper.Statements
+- `BugeaudPadicLogs.unitBallVol` (def) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.IsSaturatedSublattice` (def) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.unitBallVol_zero` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.unitBallVol_pos` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.lem_balls_vol_ge` (theorem) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.exp_neg_half_le_sqrt_one_sub_inv_pow` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.lem_balls_vol_ratio_ge` (theorem) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.zlattice_ne_bot` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.lem_balls_covol_ge` (theorem) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.lem_balls_min_last_le` (theorem) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.voronoiCell` (def) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.voronoiCell_isClosed` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.voronoiCell_measurableSet` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.exists_vadd_mem_voronoiCell` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.voronoiCell_isAddFundamentalDomain` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.volume_real_voronoiCell_eq_covolume` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.exists_mem_lattice_norm_sub_le` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.voronoiCell_subset_closedBall` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.bernoulli_sub` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.lem_balls_card_ge` (theorem) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.logPlus_nonneg` (lemma) in lean.BugeaudPadicLogs.HeightTools
+- `BugeaudPadicLogs.logPlus_mul_le` (lemma) in lean.BugeaudPadicLogs.HeightTools
+- `BugeaudPadicLogs.mul_neg_log_le_exp_inv` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.volume_cost_bound` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.lem_reduction_aux` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.lem_reduction` (theorem) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.zlatticeBasis` (def) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.covolume_eq_abs_det_orthonormal` (lemma) in lean.BugeaudPadicLogs.BugeaudMain
+- `BugeaudPadicLogs.det_cons_row_zero` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.det_cons_col_zero` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.exists_orthonormal_first` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.projPerp` (def) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.projPerp_apply` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.norm_projPerp_le` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.consZeroLinear` (def) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.consZeroIsometry` (def) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.embedPerp` (def) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.projPerp_embedPerp` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.decomp_ob_zero_embedPerp` (lemma) in lean.BugeaudPadicLogs.Lattice
+- `BugeaudPadicLogs.inner_embedPerp_left` (lemma) in lean.BugeaudPadicLogs.Lattice
+- ... and 968 more
+
 ### paper_integral-beilinson-regulators-modular-motives (+55)
 
 - `ModBeilinsonReg.IsRootProductPoly` (def) in lean.ModBeilinsonReg.Defs
@@ -4308,60 +5029,6 @@
 - `ModBeilinsonReg.gamma_residue_neg_nat` (theorem) in lean.ModBeilinsonReg.Proofs.Analysis
 - ... and 5 more
 
-### paper_non-periods (+990)
-
-- `NonPeriods.c02_connected_fiber_descent` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c03_three_tier_period_classification` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c04_non_periodicity_pi_roots_and_volume` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c08_kuga_sato_normalizations_and_petersson` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c09_full_monodromy_and_modular_gpc` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c15_complete_kuga_sato_cohomology` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c01_snc_suspension_and_ht_interval` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c05_peter_weyl_exact_wan_degree` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c06_adjoint_weight_separation_and_low_dim` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c07_period_field_tower_infinite_trdeg` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c10_ramanujan_delta_and_raw_critical_l_values` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c11_petersson_sym2_and_rankin_selberg` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c12_hodge_tensor_normality_and_full_mt` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c13_cm_modular_tori_arbitrary_weights` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c14_joint_cm_noncm_fiber_product` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.c16_nonvacuity_concrete_witnesses` (theorem) in lean.NonPeriods.Paper.Statements
-- `NonPeriods.Deep.SuspAmbVar` (inductive) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.SuspFreeVar` (inductive) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.suspIdeal` (def) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.suspElimHom` (def) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.suspInclHom` (def) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.prop_2_1_step1_coord_elim` (def) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.prop_2_1_step3_idempotent_iso` (def) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.cechDiff` (def) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.cechCone` (def) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.cechAug` (def) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.lemma_4_2_cech_simplex_exact` (theorem) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.Deep.thm_6_5_boundary_weight_induction` (theorem) in lean.NonPeriods.Deep.D09_CechAndToricBoundaryCores
-- `NonPeriods.fiberLength` (def) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.fiberLengthReal` (def) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.fiberLengthReal_eq_toReal` (lemma) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.tonelli_fiber_length_projection` (theorem) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.fubini_product_integral` (theorem) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.unitCube` (def) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.volume_unitCube` (lemma) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.unit_interval_padding_integral` (theorem) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.subgraphSet` (def) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.subgraph_volume_eq_ofReal_integral` (theorem) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.measurableSet_ratTranslate_image'` (lemma) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.volume_ratTranslate_image'` (lemma) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.isBounded_ratTranslate_image` (lemma) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.disjoint_rational_translation_assembly` (theorem) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.cmCocharacterVec` (def) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.cm_hodge_cocharacter_span_eq_top_general` (theorem) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.cm_hodge_cocharacter_torus_rank` (theorem) in lean.NonPeriods.Deep.D10_TonelliSubgraphAndCMTorusRank
-- `NonPeriods.rightTranslate` (def) in lean.NonPeriods.Deep.D11_RightTranslationAndGoursat
-- `NonPeriods.rightTranslate_apply` (theorem) in lean.NonPeriods.Deep.D11_RightTranslationAndGoursat
-- `NonPeriods.rightTranslateRep` (def) in lean.NonPeriods.Deep.D11_RightTranslationAndGoursat
-- `NonPeriods.matrixCoeff` (def) in lean.NonPeriods.Deep.D11_RightTranslationAndGoursat
-- `NonPeriods.matrixCoeff_intertwines_rightTranslate` (theorem) in lean.NonPeriods.Deep.D11_RightTranslationAndGoursat
-- ... and 940 more
-
 ### pc4959-lqc-offshell-covariance-sine-bounce (+12)
 
 - `SineBounce.eliminate` (theorem) in PC4959
@@ -4376,6 +5043,60 @@
 - `SineBounce.scaling` (theorem) in PC4959
 - `SineBounce.monotone_product` (theorem) in PC4959
 - `SineBounce.second_orbit` (theorem) in PC4959
+
+### period-applications-lean (+1052)
+
+- `PeriodInputs.simplexClasses` (theorem) in PeriodInputs
+- `PeriodInputs.realization` (theorem) in PeriodInputs
+- `PeriodInputs.paths` (theorem) in PeriodInputs
+- `PeriodInputs.simplex` (theorem) in PeriodInputs
+- `PeriodInputs.capture` (theorem) in PeriodInputs
+- `PeriodInputs.bound` (theorem) in PeriodInputs
+- `PeriodInputs.generic` (theorem) in PeriodInputs
+- `MultivariableMahlerMeasure.paths` (theorem) in Mahler
+- `MultivariableMahlerMeasure.logs` (theorem) in Mahler
+- `MultivariableMahlerMeasure.degree` (theorem) in Mahler
+- `MultivariableMahlerMeasure.boyd_mahler_measure_strict_hierarchy_conjecture` (theorem) in Mahler
+- `MultivariableMahlerMeasure.hierarchy_by_independence` (theorem) in Mahler
+- `MultivariableMahlerMeasure.explicit_witness` (theorem) in Mahler
+- `MultivariableMahlerMeasure.exact_period_order` (theorem) in Mahler
+- `MultivariableMahlerMeasure.transcendental_over_lower_periods` (theorem) in Mahler
+- `MultivariableMahlerMeasure.prime_family_independent` (theorem) in Mahler
+- `MultivariableMahlerMeasure.joint_independence` (theorem) in Mahler
+- `MultivariableMahlerMeasure.independent_gap_sequence` (theorem) in Mahler
+- `MultivariableMahlerMeasure.mahler_field_gap` (theorem) in Mahler
+- `MultivariableMahlerMeasure.period_field_gap` (theorem) in Mahler
+- `MultivariableMahlerMeasure.mixed_field_gap` (theorem) in Mahler
+- `dependencies` (def) in Verify
+- `closure` (def) in Verify
+- `main` (def) in Verify
+- `Strict.Motion.first` (def) in Strict.Motion
+- `Strict.Motion.Part` (def) in Strict.Motion
+- `Strict.Motion.choose_part` (lemma) in Strict.Motion
+- `Strict.Motion.hodge_action` (lemma) in Strict.Motion
+- `Strict.Motion.lower_zero` (lemma) in Strict.Motion
+- `Strict.Motion.Part.kills` (lemma) in Strict.Motion
+- `Strict.Motion.on_tate` (lemma) in Strict.Motion
+- `Strict.Motion.Part.entry` (lemma) in Strict.Motion
+- `Strict.Motion.layer` (def) in Strict.Trdeg
+- `Strict.Motion.mahlerField` (def) in Strict.Trdeg
+- `Strict.Motion.countable_layer` (lemma) in Strict.Trdeg
+- `Strict.Motion.countable_adjoin` (lemma) in Strict.Trdeg
+- `Strict.Motion.countable_mahler` (lemma) in Strict.Trdeg
+- `Strict.Motion.mahler_le` (lemma) in Strict.Trdeg
+- `Strict.Motion.restrict_ai` (lemma) in Strict.Trdeg
+- `Strict.Motion.trdeg_countable` (lemma) in Strict.Trdeg
+- `Strict.Motion.trdeg_of_le` (theorem) in Strict.Trdeg
+- `Strict.Motion.mahler_step` (theorem) in Strict.Trdeg
+- `Strict.Motion.coord_algebraic` (lemma) in Strict.Selector
+- `Strict.Motion.coord_bracket` (lemma) in Strict.Selector
+- `Strict.Motion.select_component` (theorem) in Strict.Selector
+- `Strict.G` (def) in Strict.Catalan
+- `Strict.arc` (def) in Strict.Catalan
+- `Strict.arc_re` (lemma) in Strict.Catalan
+- `Strict.term` (def) in Strict.Catalan
+- `Strict.at_radius` (lemma) in Strict.Catalan
+- ... and 1002 more
 
 ### pi-sine-side-results (+420)
 
@@ -4431,113 +5152,59 @@
 - `PiSine.SideResults.Exponent.eventually_score_le` (theorem) in PeakExponent
 - ... and 370 more
 
-### planar-cosine-sums (+389)
+### planar-cosine-sums (+430)
 
+- `PlanarAudit.phase` (theorem) in scripts.PaperChecks
+- `PlanarAudit.reduce_phases` (theorem) in scripts.PaperChecks
+- `PlanarAudit.independent_periods` (theorem) in scripts.PaperChecks
+- `PlanarAudit.class_large_strict` (theorem) in scripts.PaperChecks
+- `PlanarAudit.strict_majorant` (theorem) in scripts.PaperChecks
+- `PlanarAudit.class_small_strict` (theorem) in scripts.PaperChecks
+- `PlanarAudit.Data` (structure) in scripts.PaperChecks
+- `PlanarAudit.expand` (def) in scripts.PaperChecks
+- `PlanarAudit.rowQ` (def) in scripts.PaperChecks
+- `PlanarAudit.rowQ_eq` (theorem) in scripts.PaperChecks
+- `PlanarAudit.rowD` (def) in scripts.PaperChecks
+- `PlanarAudit.rowD_eq` (theorem) in scripts.PaperChecks
+- `PlanarAudit.rowH` (def) in scripts.PaperChecks
+- `PlanarAudit.rowH_eq` (theorem) in scripts.PaperChecks
+- `PlanarAudit.rowGap` (def) in scripts.PaperChecks
+- `PlanarAudit.rowGap_eq` (theorem) in scripts.PaperChecks
+- `PlanarAudit.rowBound` (def) in scripts.PaperChecks
+- `PlanarAudit.rowBound_eq` (theorem) in scripts.PaperChecks
+- `PlanarAudit.rowCubic` (def) in scripts.PaperChecks
+- `PlanarAudit.rowCubic_eq` (theorem) in scripts.PaperChecks
+- `PlanarAudit.hornerRow` (def) in scripts.PaperChecks
+- `PlanarAudit.floors` (def) in scripts.PaperChecks
+- `PlanarAudit.floorCheck` (def) in scripts.PaperChecks
+- `PlanarAudit.gridCheck` (def) in scripts.PaperChecks
+- `PlanarAudit.cubic_floor` (theorem) in scripts.PaperChecks
+- `PlanarAudit.q_floor` (theorem) in scripts.PaperChecks
+- `PlanarAudit.contact_floor` (theorem) in scripts.PaperChecks
+- `PlanarAudit.h_floor` (theorem) in scripts.PaperChecks
+- `PlanarAudit.gap_floor` (theorem) in scripts.PaperChecks
+- `PlanarAudit.bnd_floor` (theorem) in scripts.PaperChecks
+- `PlanarAudit.weight` (def) in scripts.PaperChecks
+- `PlanarAudit.weight_sum` (lemma) in scripts.PaperChecks
+- `PlanarAudit.weight_left` (lemma) in scripts.PaperChecks
+- `PlanarAudit.weight_right` (lemma) in scripts.PaperChecks
+- `PlanarAudit.value` (def) in scripts.PaperChecks
+- `PlanarAudit.left_value` (lemma) in scripts.PaperChecks
+- `PlanarAudit.right_value` (lemma) in scripts.PaperChecks
+- `PlanarAudit.value_step` (lemma) in scripts.PaperChecks
+- `PlanarAudit.horner_correct` (theorem) in scripts.PaperChecks
+- `PlanarAudit.least_floor` (theorem) in scripts.PaperChecks
+- `PlanarAudit.floor_bounds` (theorem) in scripts.PaperChecks
+- `PlanarAudit.interval_correct` (theorem) in scripts.PaperChecks
 - `primitives` (def) in scripts.CheckExports
 - `legal` (def) in scripts.CheckExports
 - `loadExport` (def) in scripts.CheckExports
-- `main` (def) in scripts.CheckExports
 - `PlanarCosineSumsClaim.wave` (def) in lean.Challenge
 - `PlanarCosineSumsClaim.values` (def) in lean.Challenge
 - `PlanarCosineSumsClaim.hex` (def) in lean.Challenge
 - `PlanarCosineSumsClaim.mean` (def) in lean.Challenge
 - `PlanarCosineSumsClaim.optimum` (theorem) in lean.Solution
-- `PlanarCosineSumsClaim.hexagon` (theorem) in lean.Solution
-- `PlanarCosineSumsClaim.second_moment` (theorem) in lean.Solution
-- `PlanarCosineSumsClaim.no_minimum` (theorem) in lean.Solution
-- `PlanarCosineSumsClaim.pointwise` (theorem) in lean.Solution
-- `PlanarCosineSumsClaim.attainment` (theorem) in lean.Solution
-- `PlanarCosineSumsClaim.comparison` (theorem) in lean.Solution
-- `PlanarCosineSumsClaim.max_of_minima` (theorem) in lean.Solution
-- `PlanarCosineSumsClaim.max_guarantee` (theorem) in lean.Solution
-- `PlanarCosineSumsClaim.fourier_share` (theorem) in lean.Solution
-- `HexWave.vec` (def) in lean.PlanarCosineSums.Hexagon
-- `HexWave.allVec` (def) in lean.PlanarCosineSums.Hexagon
-- `HexWave.vec_unit` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.vec_inj` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.vec_neg` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.all_mem` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.shell_all` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.rot_all` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.pol` (def) in lean.PlanarCosineSums.Hexagon
-- `HexWave.coeff` (def) in lean.PlanarCosineSums.Hexagon
-- `HexWave.herm_all` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.coeff_vec` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.coeff_use` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.pol_sq` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.mass_all` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.coeff_val` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.wave_bddBelow` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.exists_point` (theorem) in lean.PlanarCosineSums.Hexagon
-- `HexWave.optimizer_attains` (theorem) in lean.PlanarCosineSums.Hexagon
-- `HexWave.inf_eq_implies_minimum` (theorem) in lean.PlanarCosineSums.Hexagon
-- `HexWave.bottom_bound` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.hex_low` (lemma) in lean.PlanarCosineSums.Hexagon
-- `HexWave.hex_best` (lemma) in lean.PlanarCosineSums.Hexagon
-- `OMA.S_mo_209236.main` (theorem) in lean.PlanarCosineSums.Hexagon
-- `HexWave.Shell` (structure) in lean.PlanarCosineSums.Moments
-- `HexWave.Herm` (def) in lean.PlanarCosineSums.Moments
-- `HexWave.mass` (def) in lean.PlanarCosineSums.Moments
-- `HexWave.shift_index` (lemma) in lean.PlanarCosineSums.Moments
-- `HexWave.herm_dif` (lemma) in lean.PlanarCosineSums.Moments
-- `HexWave.herm_trans` (lemma) in lean.PlanarCosineSums.Moments
-- `HexWave.spec_real` (lemma) in lean.PlanarCosineSums.Moments
-- `HexWave.spec_trans` (lemma) in lean.PlanarCosineSums.Moments
-- ... and 339 more
-
-### poisson-entropy (+7953)
-
-- `Edge.gaussian` (theorem) in Edge
-- `Edge.correction` (theorem) in Edge
-- `Edge.outside` (theorem) in Edge
-- `Edge.tail` (theorem) in Edge
-- `Edge.width_sandwich` (theorem) in Edge
-- `IntensityBounds.affinity` (theorem) in IntensityBounds
-- `IntensityBounds.mean_gap` (theorem) in IntensityBounds
-- `IntensityBounds.variance_gap` (theorem) in IntensityBounds
-- `IntensityBounds.ratio` (theorem) in IntensityBounds
-- `IntensityBounds.obstruction` (theorem) in IntensityBounds
-- `RealOrder.raw` (def) in formal.exponential-renyi.Base
-- `RealOrder.mass` (def) in formal.exponential-renyi.Base
-- `RealOrder.H` (def) in formal.exponential-renyi.Base
-- `RealOrder.g` (def) in formal.exponential-renyi.Base
-- `RealOrder.M` (def) in formal.exponential-renyi.Base
-- `RealOrder.mean` (def) in formal.exponential-renyi.Base
-- `RealOrder.variance` (def) in formal.exponential-renyi.Base
-- `RealOrder.rawSucc` (theorem) in formal.exponential-renyi.Base
-- `RealOrder.gn` (theorem) in formal.exponential-renyi.Base
-- `RealOrder.moments` (theorem) in formal.exponential-renyi.Base
-- `RealOrder.Mpos` (theorem) in formal.exponential-renyi.Base
-- `RealOrder.termD` (theorem) in formal.exponential-renyi.Base
-- `RealOrder.MD` (theorem) in formal.exponential-renyi.Base
-- `RealOrder.meanD` (theorem) in formal.exponential-renyi.Base
-- `RealOrder.slopeH` (def) in formal.exponential-renyi.Base
-- `RealOrder.first` (theorem) in formal.exponential-renyi.Base
-- `RealOrder.second` (theorem) in formal.exponential-renyi.Base
-- `RealOrder.criterion` (theorem) in Global
-- `RealOrder.score` (def) in Global
-- `RealOrder.scoreSum` (theorem) in Global
-- `RealOrder.scoreTest` (theorem) in Global
-- `RealOrder.scales` (theorem) in Global
-- `RealOrder.rawTwo` (theorem) in Global
-- `RealOrder.geometric` (theorem) in Global
-- `RealOrder.atRootTwo` (theorem) in Global
-- `RealOrder.positiveCurvature` (theorem) in Global
-- `RealOrder.highOrder` (theorem) in Global
-- `Cert.D` (def) in Global
-- `Cert.squaring` (def) in Global
-- `Cert.bound` (lemma) in Global
-- `Cert.expLower` (lemma) in Global
-- `Cert.A` (def) in Global
-- `Cert.X` (def) in Global
-- `Cert.B` (def) in Global
-- `Cert.orderLower` (theorem) in Global
-- `Cert.Xsize` (theorem) in Global
-- `Cert.upper` (lemma) in Global
-- `Cert.cert` (lemma) in Global
-- `Cert.c` (def) in Global
-- `Cert.w` (def) in Global
-- ... and 7903 more
+- ... and 380 more
 
 ### power-series-ring-is-noetherian- (+103)
 
@@ -4647,60 +5314,6 @@
 - `Waffle.Chain.initial` (theorem) in Waffle.Chain
 - ... and 111 more
 
-### quasimodular-positivity (+115)
-
-- `UncertaintyPrinciple.sigma_gap` (theorem) in proofs.src.StrictG
-- `UncertaintyPrinciple.pref` (def) in proofs.src.StrictG
-- `UncertaintyPrinciple.den` (def) in proofs.src.StrictG
-- `UncertaintyPrinciple.wholeKernel` (def) in proofs.src.StrictG
-- `UncertaintyPrinciple.polyB` (def) in proofs.src.StrictG
-- `UncertaintyPrinciple.polyP` (def) in proofs.src.StrictG
-- `UncertaintyPrinciple.kernel_pos_all` (theorem) in proofs.src.StrictG
-- `UncertaintyPrinciple.step_eq_all` (theorem) in proofs.src.StrictG
-- `UncertaintyPrinciple.strict_successor` (theorem) in proofs.src.StrictG
-- `UncertaintyPrinciple.coeff_gtildeSeries_nonneg_all` (theorem) in proofs.src.StrictG
-- `UncertaintyPrinciple.coeff_gtildeSeries_strict` (theorem) in proofs.src.StrictG
-- `KamuiLattice.Point` (abbrev) in proofs.src.Three
-- `KamuiLattice.points` (def) in proofs.src.Three
-- `KamuiLattice.mem` (theorem) in proofs.src.Three
-- `KamuiLattice.xy` (def) in proofs.src.Three
-- `KamuiLattice.conv` (def) in proofs.src.Three
-- `KamuiLattice.eval_conv` (theorem) in proofs.src.Three
-- `KamuiLattice.turn` (def) in proofs.src.Three
-- `KamuiLattice.back` (def) in proofs.src.Three
-- `KamuiLattice.off` (theorem) in proofs.src.Three
-- `KamuiLattice.Index` (abbrev) in proofs.src.Three
-- `KamuiLattice.diagPoints` (def) in proofs.src.Three
-- `KamuiLattice.pack` (def) in proofs.src.Three
-- `KamuiLattice.unpack` (def) in proofs.src.Three
-- `KamuiLattice.rot` (def) in proofs.src.Three
-- `KamuiLattice.sumDiag` (theorem) in proofs.src.Three
-- `KamuiLattice.swapDiag` (theorem) in proofs.src.Three
-- `KamuiLattice.total_rel` (theorem) in proofs.src.Three
-- `KamuiLattice.conv_sym` (theorem) in proofs.src.Three
-- `KamuiLattice.conv_sigma` (theorem) in proofs.src.Three
-- `KamuiLattice.div_mul` (theorem) in proofs.src.Three
-- `KamuiLattice.conv_sub` (theorem) in proofs.src.Three
-- `KamuiLattice.conv_add` (theorem) in proofs.src.Three
-- `KamuiLattice.conv_mul` (theorem) in proofs.src.Three
-- `KamuiLattice.F2` (def) in proofs.src.Three
-- `KamuiLattice.R2` (def) in proofs.src.Three
-- `KamuiLattice.J2` (def) in proofs.src.Three
-- `KamuiLattice.P2` (def) in proofs.src.Three
-- `KamuiLattice.e2` (theorem) in proofs.src.Three
-- `KamuiLattice.F4` (def) in proofs.src.Three
-- `KamuiLattice.R4` (def) in proofs.src.Three
-- `KamuiLattice.J4` (def) in proofs.src.Three
-- `KamuiLattice.P4` (def) in proofs.src.Three
-- `KamuiLattice.e4` (theorem) in proofs.src.Three
-- `KamuiLattice.F6` (def) in proofs.src.Three
-- `KamuiLattice.R6` (def) in proofs.src.Three
-- `KamuiLattice.J6` (def) in proofs.src.Three
-- `KamuiLattice.P6` (def) in proofs.src.Three
-- `KamuiLattice.e6` (theorem) in proofs.src.Three
-- `VerifiedRamanujan.E2` (theorem) in proofs.src.Three
-- ... and 65 more
-
 ### quotient-sets-and-matrix-logarithms (+82)
 
 - `DihedralSix.D` (inductive) in source.DihedralSix
@@ -4809,7 +5422,7 @@
 - `one_over_one_sub_le` (theorem) in Ray.Misc.Bounds
 - ... and 967 more
 
-### riemann (+98506)
+### riemann (+98757)
 
 - `Explain.RH` (def) in Explain
 - `FromSeries.Continues` (def) in checks.SeriesChallenge
@@ -4861,7 +5474,7 @@
 - `Comparison.map_mul` (theorem) in checks.Comparison
 - `Comparison.map_neg` (theorem) in checks.Comparison
 - `Comparison.map_sub` (theorem) in checks.Comparison
-- ... and 98456 more
+- ... and 98707 more
 
 ### riemann-bandwidth1-frontier-audit (+1610)
 
@@ -4916,60 +5529,6 @@
 - `Catalog15AllLookups.block1_local_9` (theorem) in audit_exports.A1294_NODE51_TERMINAL15_20261105.source_snapshot.Catalog15AllLookups
 - `Catalog15AllLookups.block1_local_10` (theorem) in audit_exports.A1294_NODE51_TERMINAL15_20261105.source_snapshot.Catalog15AllLookups
 - ... and 1560 more
-
-### riemann-curve-dimension (+1636)
-
-- `RiemannCurve.expPrim` (def) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.expPrim_zero` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.hasDerivAt_expPrim` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.continuous_expPrim` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.norm_exp_mu_le` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.norm_expPrim_le` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.maj` (def) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.summable_maj` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.mu_eq_zero` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.four_mu_ge` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.norm_term_le_maj` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.thetaPrim` (def) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.thetaPrim_zero` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.closedUHP` (def) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.continuousOn_thetaPrim` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.hasDerivAt_thetaPrim` (theorem) in formalization.RiemannCurve.ThetaPrimitive
-- `RiemannCurve.Gπ_nonneg` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.smallBalls_two` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.not_mem_cyl_of_ne` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.cyl_middle` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.two_words` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.Fg` (def) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.continuous_Fg` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.mdep` (def) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.mdep_le` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.sub_mdep_le` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.N_le_four_sub_mdep` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.mdep_tendsto` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.mass_graph` (theorem) in formalization.RiemannCurve.Transfer5
-- `RiemannCurve.maxS` (def) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.birkhoffSum_le_maxS` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.maxS_nonneg` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.maxS_le` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.integrable_birkhoffSum` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.measurable_birkhoffSum` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.measurable_maxS` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.integrable_maxS` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.integral_comp_mp` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.garsia_aux` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.maximal_lemma` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.maxS_mono` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.Unb` (def) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.preimage_Unb` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.measurableSet_Unb` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.ae_notMem_Unb` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.birkhoffSum_sub_const` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.ae_eventually_lt` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.birkhoff_ergodic` (theorem) in formalization.RiemannCurve.Birkhoff
-- `RiemannCurve.steps` (def) in formalization.RiemannCurve.Grid
-- `RiemannCurve.steps_le` (theorem) in formalization.RiemannCurve.Grid
-- ... and 1586 more
 
 ### riemann-zeros (+4912)
 
@@ -5241,6 +5800,60 @@
 - `Sept.OrderedGold` (def) in Sept.Rebase
 - ... and 602 more
 
+### seven-harmonic-crest-factor-lean (+314)
+
+- `CFM.Seven.unitWave` (def) in Research.Claim.Main
+- `CFM.Seven.wave` (def) in Research.Claim.Main
+- `CFM.Seven.slope` (def) in Research.Claim.Main
+- `CFM.Seven.HasPeakAtMost` (def) in Research.Claim.Main
+- `CFM.Seven.unitWave_gauge` (theorem) in Research.Claim.Main
+- `CFM.Seven.chartCos` (def) in Research.Claim.Main
+- `CFM.Seven.chartSin` (def) in Research.Claim.Main
+- `CFM.Seven.chart_circle` (theorem) in Research.Claim.Main
+- `CFM.Seven.chart_inverse` (theorem) in Research.Claim.Main
+- `CFM.Seven.harmonic` (def) in Research.Claim.Main
+- `CFM.Seven.harmonic_trig` (theorem) in Research.Claim.Main
+- `CFM.Seven.harmonic_scale` (theorem) in Research.Claim.Main
+- `CFM.Seven.harmonic_coords` (theorem) in Research.Claim.Main
+- `CFM.Seven.modeTerm` (def) in Research.Claim.Main
+- `CFM.Seven.waveNumerator` (def) in Research.Claim.Main
+- `CFM.Seven.wave_numerator` (theorem) in Research.Claim.Main
+- `CFM.Seven.derivativeMode` (def) in Research.Claim.Main
+- `CFM.Seven.derivativeNumerator` (def) in Research.Claim.Main
+- `CFM.Seven.derivative_numerator` (theorem) in Research.Claim.Main
+- `CFM.Seven.D` (def) in Research.Claim.Main
+- `CFM.Seven.U` (def) in Research.Claim.Main
+- `CFM.Seven.V` (def) in Research.Claim.Main
+- `CFM.Seven.Q` (def) in Research.Claim.Main
+- `CFM.Seven.Qr` (def) in Research.Claim.Main
+- `CFM.Seven.R` (def) in Research.Claim.Main
+- `CFM.Seven.Rr` (def) in Research.Claim.Main
+- `CFM.Seven.D_pos` (theorem) in Research.Claim.Main
+- `CFM.Seven.circle_phases` (theorem) in Research.Claim.Main
+- `CFM.Seven.U_eq` (theorem) in Research.Claim.Main
+- `CFM.Seven.V_eq` (theorem) in Research.Claim.Main
+- `CFM.Seven.wave_chart` (theorem) in Research.Claim.Main
+- `CFM.Seven.wave_chart_reciprocal` (theorem) in Research.Claim.Main
+- `CFM.Seven.slope_chart` (theorem) in Research.Claim.Main
+- `CFM.Seven.slope_chart_reciprocal` (theorem) in Research.Claim.Main
+- `CFM.Seven.wave_chart_excluded` (theorem) in Research.Claim.Main
+- `CFM.Seven.PhaseCircles` (def) in Research.Claim.Main
+- `CFM.Seven.Feasible` (def) in Research.Claim.Main
+- `CFM.Seven.cos_sin_circle` (theorem) in Research.Claim.Main
+- `CFM.Seven.feasible_iff_angular` (theorem) in Research.Claim.Main
+- `CFM.Seven.unitWave_add_int` (theorem) in Research.Claim.Main
+- `CFM.Seven.angular_wave_in_period` (theorem) in Research.Claim.Main
+- `CFM.Seven.feasible_iff_period` (theorem) in Research.Claim.Main
+- `CFM.Seven.peak` (def) in Research.Claim.Main
+- `CFM.Seven.peak_isGreatest` (theorem) in Research.Claim.Main
+- `CFM.Seven.peak_attains` (theorem) in Research.Claim.Main
+- `CFM.Seven.peak_le_iff` (theorem) in Research.Claim.Main
+- `CFM.Seven.rms` (def) in Research.Claim.Main
+- `CFM.Seven.crestFactor` (def) in Research.Claim.Main
+- `CFM.Seven.cosMode` (def) in Research.Claim.Main
+- `CFM.Seven.integral_cos_mode` (theorem) in Research.Claim.Main
+- ... and 264 more
+
 ### sine-rigidity-lean (+148)
 
 - `Sine.cosineNode` (def) in proof.Proof.CosineNodes
@@ -5294,6 +5907,60 @@
 - `Sine.integral_bounded_kernel_swap` (theorem) in proof.Proof.BoundedKernelFubini
 - `Sine.ae_smoothConvolution_eq` (theorem) in proof.Proof.ConvolutionAEEq
 - ... and 98 more
+
+### six-harmonic-crest-factor-lean (+21212)
+
+- `CFM.Six.cover_all` (theorem) in Research.Claim.Main
+- `CFM.Six.caseA` (theorem) in Research.Claim.Main
+- `CFM.Six.PhaseCover.cover3LRLLRLLLTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLLL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLLRTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLLR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRLTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRLLTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRLL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRLRLTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRLRL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRLRRTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRLRR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRLR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRRTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRRR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLRR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRLR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover3LRLLRL` (theorem) in MathResearch.CFM6.CoverData
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLLTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLRLLTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLRLL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLRLRTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLRLR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLRL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLRRTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLRR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLLR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRLTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRRLTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRRL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRRRLTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRRRL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRRRRTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRRRR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRRR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLRR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLLR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLRTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLLR` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLL` (theorem) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLRTree` (def) in MathResearch.CFM6.CoverPart88
+- `CFM.Six.PhaseCover.cover5LLRRRRRLLLRLRRLLLRRRRLLLR` (theorem) in MathResearch.CFM6.CoverPart88
+- ... and 21162 more
 
 ### size6-automorphism-rho (+138)
 
@@ -5369,59 +6036,59 @@
 - `continuous_on.id_log` (lemma) in src.ScholzeLog.logLemmas.SuperfluousLemmas
 - `diff_helper` (lemma) in src.ScholzeLog.logLemmas.SuperfluousLemmas
 
-### steinerberger-61-sine-sums (+112)
+### steinerberger-61-sine-sums (+4711)
 
-- `Stein61.sin_grid_telescope` (theorem) in steinerberger-61-cusp.NearCusp
-- `Stein61.cos_grid_abs_bound` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.weighted_cos_grid_abs_bound` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cosHarmonic` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cosHarmonic_initial` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cosHarmonic_tail` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.circleGap` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.circleGap_bounds` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cosHarmonic_periodic` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cosHarmonic_circleGap` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cutoffLog` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cosHarmonic_cutoffLog_nonneg` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cosHarmonic_cutoffLog` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cosHarmonic_cauchy` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.harmTerm` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.radial_harmonic` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61.cosHarmonic_log_limit` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.wave` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.waveDeriv` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.waveCoeff` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.waveDerivCoeff` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.wave_hasDeriv` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.waveDeriv_hasDeriv` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.waveCoeff_nonzero` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.waveCoeff_zero` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.circleWave` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.circleWave_coeff` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.sineWeight` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.sineWeight_nonneg` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.summable_sineWeight` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.waveCoeff_even` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.waveCoeff_posnat` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.summable_waveCoeff` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.sine_abs_fourier_int` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.fourierTerm_re` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.summable_fourierTerm_re` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.sine_abs_fourier` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.centeredSine` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.summable_weightedCos` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Fourier.centeredSine_fourier` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.globalGap` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.divisorLog` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.weightedHarmonic` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.centeredSine_eq_weightedHarmonic` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.divisorLog_nonneg` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.weightedHarmonic_tendsto` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.abs_weightedHarmonic_bound` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.centeredSine_tendsto_finite` (theorem) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.weightedCutoff` (def) in steinerberger-61-cusp.GlobalCentered
-- `Stein61Global.cutoff_bounds` (theorem) in steinerberger-61-cusp.GlobalCentered
-- ... and 62 more
+- `Stein61.sin_grid_telescope` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cos_grid_abs_bound` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.weighted_cos_grid_abs_bound` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cosHarmonic` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cosHarmonic_initial` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cosHarmonic_tail` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.circleGap` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.circleGap_bounds` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cosHarmonic_periodic` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cosHarmonic_circleGap` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cutoffLog` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cosHarmonic_cutoffLog_nonneg` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cosHarmonic_cutoffLog` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cosHarmonic_cauchy` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.harmTerm` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.radial_harmonic` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61.cosHarmonic_log_limit` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.wave` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.waveDeriv` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.waveCoeff` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.waveDerivCoeff` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.wave_hasDeriv` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.waveDeriv_hasDeriv` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.waveCoeff_nonzero` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.waveCoeff_zero` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.circleWave` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.circleWave_coeff` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.sineWeight` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.sineWeight_nonneg` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.summable_sineWeight` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.waveCoeff_even` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.waveCoeff_posnat` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.summable_waveCoeff` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.sine_abs_fourier_int` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.fourierTerm_re` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.summable_fourierTerm_re` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.sine_abs_fourier` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.centeredSine` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.summable_weightedCos` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Fourier.centeredSine_fourier` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.globalGap` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.divisorLog` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.weightedHarmonic` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.centeredSine_eq_weightedHarmonic` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.divisorLog_nonneg` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.weightedHarmonic_tendsto` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.abs_weightedHarmonic_bound` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.centeredSine_tendsto_finite` (theorem) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.weightedCutoff` (def) in steinerberger-61-moving-ring-lower.Base
+- `Stein61Global.cutoff_bounds` (theorem) in steinerberger-61-moving-ring-lower.Base
+- ... and 4661 more
 
 ### stirling (+45)
 
@@ -5471,59 +6138,167 @@
 - `stirling.second_wallis_limit` (lemma) in src.90_stirlings_formula
 - `stirling.an_has_limit_sqrt_pi` (lemma) in src.90_stirlings_formula
 
-### super-logarithmic-gaps-non-commutative-rank-lean (+472)
+### sub-weyl-disc-eight (+760)
 
-- `MLNC.PrUb.coefM` (def) in lean.MLNC.PrReduce
-- `MLNC.PrUb.tr` (def) in lean.MLNC.PrReduce
-- `MLNC.PrUb.reidx` (def) in lean.MLNC.PrReduce
-- `MLNC.PrUb.coefM_tr` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.tr_tr` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.tr_one` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.isPR1_tr` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.tr_sum` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.rowDecomp'` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.partitionRank_nonempty` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.partitionRank_tr_le` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.partitionRank_reidx_le` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.evalAt_tr` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.evalAt_reidx` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.cstF` (def) in lean.MLNC.PrReduce
-- `MLNC.PrUb.generic_tr` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.commRank_tr_of_isUnit` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.commRank_reidx` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.exists_unit_minor` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.exists_unit_minor'` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.exists_equiv_sum` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.block_elim` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.reduce_of_point` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.evalAt_eq_map` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.rank_evalAt_le` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.exists_point` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.reduce` (theorem) in lean.MLNC.PrReduce
-- `MLNC.PrUb.exists_unit_submatrix` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.rank_map_field` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.rank_map_injective` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.term_eq_monomial` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.polyS_eq_sum` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.monoP_injective` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.coeff_polyS` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.exists_of_coeff_polyS` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.degI_monoP` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.degI_of_coeff_polyS` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.PrUb.coeff_mono_mul` (theorem) in lean.MLNC.PrConvAux
-- `MLNC.ncrkOver` (def) in lean.MLNC.Spec2
-- `MLNC.stmt_lem_field_invariance` (def) in lean.MLNC.Spec2
-- `MLNC.FieldInv.coef` (def) in lean.MLNC.FieldInvA
-- `MLNC.FieldInv.idx` (def) in lean.MLNC.FieldInvA
-- `MLNC.FieldInv.idx_zero` (theorem) in lean.MLNC.FieldInvA
-- `MLNC.FieldInv.elimIn` (def) in lean.MLNC.FieldInvA
-- `MLNC.FieldInv.elimOut` (def) in lean.MLNC.FieldInvA
-- `MLNC.FieldInv.eq_elimIn` (theorem) in lean.MLNC.FieldInvA
-- `MLNC.FieldInv.eq_elimOut` (theorem) in lean.MLNC.FieldInvA
-- `MLNC.FieldInv.compress_of_decomp` (theorem) in lean.MLNC.FieldInvA
-- `MLNC.FieldInv.crd` (def) in lean.MLNC.FieldInvA
-- `MLNC.FieldInv.sum_crd` (theorem) in lean.MLNC.FieldInvA
-- ... and 422 more
+- `SubWeyl.Pair` (structure) in Challenge
+- `SubWeyl.Pair.easy` (def) in Challenge
+- `SubWeyl.Pair.A` (def) in Challenge
+- `SubWeyl.Pair.B` (def) in Challenge
+- `SubWeyl.Pair.central` (def) in Challenge
+- `SubWeyl.Word` (inductive) in Challenge
+- `SubWeyl.Word.pair` (def) in Challenge
+- `SubWeyl.DiscEight.R` (abbrev) in Challenge
+- `SubWeyl.DiscEight.u₀` (def) in Challenge
+- `SubWeyl.DiscEight.x₁` (def) in Challenge
+- `SubWeyl.DiscEight.x₂` (def) in Challenge
+- `SubWeyl.DiscEight.NonzeroIdeal` (abbrev) in Challenge
+- `SubWeyl.DiscEight.index` (def) in Challenge
+- `SubWeyl.angleFreq` (def) in Challenge
+- `SubWeyl.beta` (def) in Challenge
+- `SubWeyl.absPower` (def) in Challenge
+- `SubWeyl.height` (def) in Challenge
+- `SubWeyl.idealTerm` (def) in Challenge
+- `SubWeyl.Coefficients` (abbrev) in Challenge
+- `SubWeyl.Invariant` (def) in Challenge
+- `SubWeyl.residueNorm` (def) in Challenge
+- `SubWeyl.rayTerm` (def) in Challenge
+- `SubWeyl.Values` (abbrev) in Challenge
+- `SubWeyl.Continues` (def) in Challenge
+- `SubWeyl.rayBound` (def) in Challenge
+- `SubWeyl.OrthogonalRows` (def) in Challenge
+- `SubWeyl.Estimates` (def) in Challenge
+- `SubWeyl.toImplWord` (def) in Solution
+- `SubWeyl.toImplWord_pair` (theorem) in Solution
+- `SubWeyl.toImplWord_central` (theorem) in Solution
+- `SubWeylImpl.Results.SubWeyl.Accurate` (def) in SubWeylImpl.Results.SubWeyl.Precision
+- `SubWeylImpl.Results.SubWeyl.Rapid.add` (theorem) in SubWeylImpl.Results.SubWeyl.Precision
+- `SubWeylImpl.Results.SubWeyl.Tame.rapid` (theorem) in SubWeylImpl.Results.SubWeyl.Precision
+- `SubWeylImpl.Results.SubWeyl.Accurate.rapid` (theorem) in SubWeylImpl.Results.SubWeyl.Precision
+- `SubWeylImpl.Results.SubWeyl.error_piece` (theorem) in SubWeylImpl.Results.SubWeyl.Precision
+- `SubWeylImpl.Results.SubWeyl.sum_change` (theorem) in SubWeylImpl.Results.SubWeyl.Precision
+- `SubWeylImpl.Results.SubWeyl.empty_box` (theorem) in SubWeylImpl.Results.SubWeyl.Precision
+- `SubWeylImpl.Results.SubWeyl.long_zero` (theorem) in SubWeylImpl.Results.SubWeyl.Precision
+- `SubWeylImpl.Results.SubWeyl.outputs` (def) in SubWeylImpl.Results.SubWeyl.Dual
+- `SubWeylImpl.Results.SubWeyl.Transform` (def) in SubWeylImpl.Results.SubWeyl.Dual
+- `SubWeylImpl.Results.SubWeyl.dual_size` (theorem) in SubWeylImpl.Results.SubWeyl.Dual
+- `SubWeylImpl.Results.SubWeyl.factor_size` (theorem) in SubWeylImpl.Results.SubWeyl.Dual
+- `SubWeylImpl.Results.SubWeyl.dual_transfer` (theorem) in SubWeylImpl.Results.SubWeyl.Dual
+- `SubWeylImpl.Results.SubWeyl.estimate_dual` (theorem) in SubWeylImpl.Results.SubWeyl.Dual
+- `SubWeylImpl.Results.SubWeyl.basic_dual` (theorem) in SubWeylImpl.Results.SubWeyl.Dual
+- `SubWeylImpl.Results.SubWeyl.Points` (abbrev) in SubWeylImpl.Results.SubWeyl.Box
+- `SubWeylImpl.Results.SubWeyl.line` (def) in SubWeylImpl.Results.SubWeyl.Box
+- `SubWeylImpl.Results.SubWeyl.line_ne` (theorem) in SubWeylImpl.Results.SubWeyl.Box
+- `SubWeylImpl.Results.SubWeyl.Angle` (structure) in SubWeylImpl.Results.SubWeyl.Box
+- `SubWeylImpl.Results.SubWeyl.quadratic` (def) in SubWeylImpl.Results.SubWeyl.Box
+- ... and 710 more
+
+### super-logarithmic-gaps-non-commutative-rank-lean (+1221)
+
+- `KDV.stmt_lem_residual` (def) in lean.KDV.Spec2
+- `KDV.ResBounds.rowDim` (def) in lean.KDV.ResBounds
+- `KDV.ResBounds.colDim` (def) in lean.KDV.ResBounds
+- `KDV.ResBounds.maxRk` (def) in lean.KDV.ResBounds
+- `KDV.ResBounds.Qset` (def) in lean.KDV.ResBounds
+- `KDV.ResBounds.Rset` (def) in lean.KDV.ResBounds
+- `KDV.ResBounds.Q21` (def) in lean.KDV.ResBounds
+- `KDV.ResBounds.R1` (def) in lean.KDV.ResBounds
+- `KDV.ResBounds.residual_drow` (theorem) in lean.KDV.ResBounds
+- `KDV.ResBounds.dR_le` (theorem) in lean.KDV.ResBounds
+- `KDV.ResBounds.rank_Q_le` (theorem) in lean.KDV.ResBounds
+- `KDV.ResBounds.crk_res_le` (theorem) in lean.KDV.ResBounds
+- `KDV.ResBounds.N_bounds` (theorem) in lean.KDV.ResBounds
+- `KDV.ResBounds.maxU` (def) in lean.KDV.ResBounds
+- `KDV.ResBounds.mem_maxU` (theorem) in lean.KDV.ResBounds
+- `KDV.ResBounds.mem_V_iff` (theorem) in lean.KDV.ResBounds
+- `KDV.ResBounds.maxU_codim` (theorem) in lean.KDV.ResBounds
+- `KDV.ResBounds.rowDim_Q21` (theorem) in lean.KDV.ResBounds
+- `KDV.ResBounds.maxU_q` (theorem) in lean.KDV.ResBounds
+- `KDV.KCFSplit.LBx_mul` (theorem) in lean.KDV.KCFSplitB
+- `KDV.KCFSplit.LBy_mul` (theorem) in lean.KDV.KCFSplitB
+- `KDV.KCFSplit.toepG_vecMul` (theorem) in lean.KDV.KCFSplitB
+- `KDV.KCFSplit.decouple` (theorem) in lean.KDV.KCFSplitB
+- `KDV.KCFSplit.fromBlocks_mulVec_elim` (theorem) in lean.KDV.KCFSplitB
+- `KDV.KCFSplit.elim_eq_zero` (theorem) in lean.KDV.KCFSplitB
+- `KDV.KCFSplit.lift` (theorem) in lean.KDV.KCFSplitB
+- `KDV.Krylov.Aq` (abbrev) in lean.KDV.KrylovStep
+- `KDV.Krylov.Setup` (structure) in lean.KDV.KrylovStep
+- `KDV.Krylov.Pg` (def) in lean.KDV.KrylovStep
+- `KDV.Krylov.QQg` (def) in lean.KDV.KrylovStep
+- `KDV.Krylov.Rg` (def) in lean.KDV.KrylovStep
+- `KDV.Krylov.toBlocks₁₁_lin` (theorem) in lean.KDV.KrylovStep
+- `KDV.Krylov.toBlocks₁₂_lin` (theorem) in lean.KDV.KrylovStep
+- `KDV.Krylov.toBlocks₂₁_lin` (theorem) in lean.KDV.KrylovStep
+- `KDV.Krylov.gen_higher_id` (theorem) in lean.KDV.KrylovStep
+- `KDV.Krylov.Inv` (def) in lean.KDV.KrylovStep
+- `KDV.Krylov.bcSp_top` (theorem) in lean.KDV.KrylovStep
+- `KDV.Krylov.inv_top` (theorem) in lean.KDV.KrylovStep
+- `KDV.Krylov.pencil` (def) in lean.KDV.KrylovStep
+- `KDV.Krylov.gen_pencil` (theorem) in lean.KDV.KrylovStep
+- `KDV.Krylov.submatrix_id_mulVec` (theorem) in lean.KDV.KrylovStep
+- `KDV.Krylov.pencil_kills` (theorem) in lean.KDV.KrylovStep
+- `KDV.Krylov.pencil_kills_krylov` (theorem) in lean.KDV.KrylovStep
+- `KDV.P3W.le_finrank_of_li` (theorem) in lean.KDV.P3Wit
+- `KDV.P3W.rank_add_one_le` (theorem) in lean.KDV.P3Wit
+- `KDV.P3W.eq_top_of_single` (theorem) in lean.KDV.P3Wit
+- `KDV.P3W.img` (def) in lean.KDV.P3Wit
+- `KDV.P3W.mem_img` (theorem) in lean.KDV.P3Wit
+- `KDV.P3W.ncrk_ge` (theorem) in lean.KDV.P3Wit
+- `KDV.P3W.ncrk_le_width` (theorem) in lean.KDV.P3Wit
+- ... and 1171 more
+
+### ten-harmonic-crest-factor-lean (+8382)
+
+- `CFM.Ten.unitWave` (def) in Research.Claim.Main
+- `CFM.Ten.wave` (def) in Research.Claim.Main
+- `CFM.Ten.waveOf` (def) in Research.Claim.Main
+- `CFM.Ten.rel` (def) in Research.Claim.Main
+- `CFM.Ten.rel_zero` (theorem) in Research.Claim.Main
+- `CFM.Ten.wave_eq` (theorem) in Research.Claim.Main
+- `CFM.Ten.sqrt_pos` (theorem) in Research.Claim.Main
+- `CFM.Ten.unitWave_gauge` (theorem) in Research.Claim.Main
+- `CFM.Ten.chartCos` (def) in Research.Claim.Main
+- `CFM.Ten.chartSin` (def) in Research.Claim.Main
+- `CFM.Ten.chart_circle` (theorem) in Research.Claim.Main
+- `CFM.Ten.chart_inverse` (theorem) in Research.Claim.Main
+- `CFM.Ten.harmonic` (def) in Research.Claim.Main
+- `CFM.Ten.harmonic_trig` (theorem) in Research.Claim.Main
+- `CFM.Ten.harmonic_scale` (theorem) in Research.Claim.Main
+- `CFM.Ten.harmonic_coords` (theorem) in Research.Claim.Main
+- `CFM.Ten.cos_sin_circle` (theorem) in Research.Claim.Main
+- `CFM.Ten.circle_phases` (theorem) in Research.Claim.Main
+- `CFM.Ten.HasPeakAtMost` (def) in Research.Claim.Main
+- `CFM.Ten.unitWave_add_int` (theorem) in Research.Claim.Main
+- `CFM.Ten.angular_wave_in_period` (theorem) in Research.Claim.Main
+- `CFM.Ten.period_iff` (theorem) in Research.Claim.Main
+- `CFM.Ten.peak` (def) in Research.Claim.Main
+- `CFM.Ten.peak_isGreatest` (theorem) in Research.Claim.Main
+- `CFM.Ten.peak_attains` (theorem) in Research.Claim.Main
+- `CFM.Ten.peak_le_iff` (theorem) in Research.Claim.Main
+- `CFM.Ten.rms` (def) in Research.Claim.Main
+- `CFM.Ten.crestFactor` (def) in Research.Claim.Main
+- `CFM.Ten.cosMode` (def) in Research.Claim.Main
+- `CFM.Ten.integral_cos_mode` (theorem) in Research.Claim.Main
+- `CFM.Ten.sinMode` (def) in Research.Claim.Main
+- `CFM.Ten.integral_sin_product` (theorem) in Research.Claim.Main
+- `CFM.Ten.meanSquare_eq` (theorem) in Research.Claim.Main
+- `CFM.Ten.rms_eq` (theorem) in Research.Claim.Main
+- `CFM.Ten.optimalPeak` (def) in Research.Claim.Main
+- `CFM.Ten.optimalCrestFactor` (def) in Research.Claim.Main
+- `CFM.Ten.crestFactor_eq` (theorem) in Research.Claim.Main
+- `CFM.Ten.sin_shift` (theorem) in Research.Claim.Main
+- `CFM.Ten.cos_shift` (theorem) in Research.Claim.Main
+- `CFM.Ten.tc` (def) in Research.Claim.Main
+- `CFM.Ten.ts` (def) in Research.Claim.Main
+- `CFM.Ten.waveOf_transform` (theorem) in Research.Claim.Main
+- `CFM.Ten.bound_transform` (theorem) in Research.Claim.Main
+- `CFM.Ten.transform_twice` (theorem) in Research.Claim.Main
+- `CFM.Ten.Cover.P` (def) in Research.Claim.Main
+- `CFM.Ten.Cover.X` (def) in Research.Claim.Main
+- `CFM.Ten.Cover.X2` (def) in Research.Claim.Main
+- `CFM.Ten.Cover.X3` (def) in Research.Claim.Main
+- `CFM.Ten.Cover.WM` (def) in Research.Claim.Main
+- `CFM.Ten.Cover.X2_eq` (theorem) in Research.Claim.Main
+- ... and 8332 more
 
 ### transcendental (+236)
 
@@ -5737,60 +6512,6 @@
 - `Weierstrass.Predecessor.retained_collision_cost_rate` (theorem) in formalization.Weierstrass.SlopePacking
 - ... and 1365 more
 
-### windowed-shor-ecc-lean (+95)
-
-- `ShorWindowed.midSineKernel_closed_form_and_quartic_bound` (theorem) in Solution
-- `ShorWindowed.discrete_wirtinger_dual_optimality` (theorem) in Solution
-- `ShorWindowed.midSine_exact_moments_and_tail` (theorem) in Solution
-- `ShorWindowed.topSine_factorization_and_tail_bound` (theorem) in Solution
-- `ShorWindowed.ekera_multirun_concentration` (theorem) in Solution
-- `ShorWindowed.secp256k1_fleet_reduction_certified` (theorem) in Solution
-- `ShorWindowed.cloned_priming_abelian_equivalence` (theorem) in Solution
-- `ShorWindowed.short_weierstrass_and_sextic_twist_masking` (theorem) in Solution
-- `ShorWindowed.quartic_twist_jacobi_masking_j1728` (theorem) in Solution
-- `ShorWindowed.subset_state_trace_distance_propagation` (theorem) in Solution
-- `ShorWindowed.midSineWeight` (def) in ShorWindowed.Defs
-- `ShorWindowed.dirSineWeight` (def) in ShorWindowed.Defs
-- `ShorWindowed.topSineWeight` (def) in ShorWindowed.Defs
-- `ShorWindowed.qftProb` (def) in ShorWindowed.Defs
-- `ShorWindowed.midSineKernel` (def) in ShorWindowed.Defs
-- `ShorWindowed.unifKernel` (def) in ShorWindowed.Defs
-- `ShorWindowed.topSineKernel` (def) in ShorWindowed.Defs
-- `ShorWindowed.centeredRange` (def) in ShorWindowed.Defs
-- `ShorWindowed.phaseError` (def) in ShorWindowed.Defs
-- `ShorWindowed.distToInt` (def) in ShorWindowed.Defs
-- `ShorWindowed.ekeraJointProb` (def) in ShorWindowed.Defs
-- `ShorWindowed.ekeraLatticeErr` (def) in ShorWindowed.Defs
-- `ShorWindowed.ballVol` (def) in ShorWindowed.Defs
-- `ShorWindowed.ekeraVolQuotient` (def) in ShorWindowed.Defs
-- `ShorWindowed.secp256k1_p` (def) in ShorWindowed.Defs
-- `ShorWindowed.secp256k1_r` (def) in ShorWindowed.Defs
-- `ShorWindowed.secp256k1_Gx` (def) in ShorWindowed.Defs
-- `ShorWindowed.secp256k1_Gy` (def) in ShorWindowed.Defs
-- `ShorWindowed.applySubStep` (def) in ShorWindowed.Defs
-- `ShorWindowed.treeCloneAux` (def) in ShorWindowed.Defs
-- `ShorWindowed.treeClone` (def) in ShorWindowed.Defs
-- `ShorWindowed.initPrimingState` (def) in ShorWindowed.Defs
-- `ShorWindowed.hyperplaneState` (def) in ShorWindowed.Defs
-- `ShorWindowed.applyCtrlAdds` (def) in ShorWindowed.Defs
-- `ShorWindowed.seqCtrlAdds` (def) in ShorWindowed.Defs
-- `ShorWindowed.reducedDensity` (def) in ShorWindowed.Defs
-- `ShorWindowed.subsetUniformState` (def) in ShorWindowed.Defs
-- `ShorWindowed.pureTraceDist` (def) in ShorWindowed.Defs
-- `ShorWindowed.weierstrassAff` (def) in ShorWindowed.Defs
-- `ShorWindowed.jacobiQuarticAff` (def) in ShorWindowed.Defs
-- `ShorWindowed.card_pow_image_units` (lemma) in ShorWindowed.SuperpositionMasking
-- `ShorWindowed.gcd_two_card_sub_one` (lemma) in ShorWindowed.SuperpositionMasking
-- `ShorWindowed.card_filter_fiberwise_const` (lemma) in ShorWindowed.SuperpositionMasking
-- `ShorWindowed.card_bij_of_bijOn` (lemma) in ShorWindowed.SuperpositionMasking
-- `ShorWindowed.exp_two_mul_I_ne_one_of_sin_ne_zero` (lemma) in ShorWindowed.SineKernel
-- `ShorWindowed.exp_sub_one_eq_two_I_sin` (lemma) in ShorWindowed.SineKernel
-- `ShorWindowed.exp_add_one_eq_two_cos` (lemma) in ShorWindowed.SineKernel
-- `ShorWindowed.sum_exp_two_mul_I` (lemma) in ShorWindowed.SineKernel
-- `ShorWindowed.sum_exp_roots_of_unity` (lemma) in ShorWindowed.SineKernel
-- `ShorWindowed.sq_mul_cos_le_sin_sq` (lemma) in ShorWindowed.SineKernel
-- ... and 45 more
-
 ### zeta-density-three-over-two-sigma-lean (+3562)
 
 - `DensityStronger.exact_membership` (theorem) in lean.Solution
@@ -5955,4 +6676,4 @@
 
 ## Update History (1 runs)
 
-- **2026-12-21T08:35:08.176715+00:00**: Checked 134 repos, updated 135, +462482 -0 declarations
+- **2026-12-28T08:54:07.941206+00:00**: Checked 148 repos, updated 149, +564443 -0 declarations
